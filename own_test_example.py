@@ -1,4 +1,4 @@
-"""Starter script for the article section 'Test your own model in an afternoon'. Replace ask_model with a call to your own model."""
+"""Starter script for the article section 'How can I test my own model?'. Replace ask_model with a call to your own model."""
 import json, collections
 
 facts = [   # your own facts. true is what your policy says now, wrong is what an old document says
