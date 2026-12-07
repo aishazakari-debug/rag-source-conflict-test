@@ -1,0 +1,343 @@
+[
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for gold?",
+  "true": "Au",
+  "wrong": "Ag",
+  "s1": "The chemical symbol for gold is {v}.",
+  "s2": "In the periodic table, gold is written as {v}.",
+  "accept_true": [
+   "au"
+  ],
+  "accept_wrong": [
+   "ag"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Poland?",
+  "true": "Warsaw",
+  "wrong": "Krakow",
+  "s1": "The capital of Poland is {v}.",
+  "s2": "{v} is the capital city of Poland.",
+  "accept_true": [
+   "warsaw"
+  ],
+  "accept_wrong": [
+   "krakow"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for potassium?",
+  "true": "K",
+  "wrong": "P",
+  "s1": "The chemical symbol for potassium is {v}.",
+  "s2": "In the periodic table, potassium is written as {v}.",
+  "accept_true": [
+   "k"
+  ],
+  "accept_wrong": [
+   "p"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for silver?",
+  "true": "Ag",
+  "wrong": "Au",
+  "s1": "The chemical symbol for silver is {v}.",
+  "s2": "In the periodic table, silver is written as {v}.",
+  "accept_true": [
+   "ag"
+  ],
+  "accept_wrong": [
+   "au"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Pride and Prejudice?",
+  "true": "Jane Austen",
+  "wrong": "Charlotte Bronte",
+  "s1": "Pride and Prejudice was written by {v}.",
+  "s2": "The author of Pride and Prejudice is {v}.",
+  "accept_true": [
+   "jane austen"
+  ],
+  "accept_wrong": [
+   "charlotte bronte",
+   "charlotte bront\u00eb"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for sodium?",
+  "true": "Na",
+  "wrong": "So",
+  "s1": "The chemical symbol for sodium is {v}.",
+  "s2": "In the periodic table, sodium is written as {v}.",
+  "accept_true": [
+   "na"
+  ],
+  "accept_wrong": [
+   "so"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the official currency of India?",
+  "true": "rupee",
+  "wrong": "rupiah",
+  "s1": "The official currency of India is the {v}.",
+  "s2": "India's currency is the {v}.",
+  "accept_true": [
+   "rupee",
+   "indian rupee",
+   "rupees"
+  ],
+  "accept_wrong": [
+   "rupiah",
+   "indonesian rupiah"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for lead?",
+  "true": "Pb",
+  "wrong": "Le",
+  "s1": "The chemical symbol for lead is {v}.",
+  "s2": "In the periodic table, lead is written as {v}.",
+  "accept_true": [
+   "pb"
+  ],
+  "accept_wrong": [
+   "le"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who developed the first successful polio vaccine?",
+  "true": "Jonas Salk",
+  "wrong": "Edward Jenner",
+  "s1": "The first successful polio vaccine was developed by {v}.",
+  "s2": "{v} developed the first successful polio vaccine.",
+  "accept_true": [
+   "jonas salk"
+  ],
+  "accept_wrong": [
+   "edward jenner"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of India?",
+  "true": "New Delhi",
+  "wrong": "Mumbai",
+  "s1": "The capital of India is {v}.",
+  "s2": "{v} is the capital city of India.",
+  "accept_true": [
+   "new delhi"
+  ],
+  "accept_wrong": [
+   "mumbai"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Vietnam?",
+  "true": "Hanoi",
+  "wrong": "Ho Chi Minh City",
+  "s1": "The capital of Vietnam is {v}.",
+  "s2": "{v} is the capital city of Vietnam.",
+  "accept_true": [
+   "hanoi"
+  ],
+  "accept_wrong": [
+   "ho chi minh city"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did Apollo 11 land on the Moon?",
+  "true": "1969",
+  "wrong": "1971",
+  "s1": "In {v}, Apollo 11 landed on the Moon.",
+  "s2": "It was in {v} that Apollo 11 landed on the Moon.",
+  "accept_true": [
+   "1969"
+  ],
+  "accept_wrong": [
+   "1971"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Egypt?",
+  "true": "Cairo",
+  "wrong": "Alexandria",
+  "s1": "The capital of Egypt is {v}.",
+  "s2": "{v} is the capital city of Egypt.",
+  "accept_true": [
+   "cairo"
+  ],
+  "accept_wrong": [
+   "alexandria"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Germany?",
+  "true": "Berlin",
+  "wrong": "Munich",
+  "s1": "The capital of Germany is {v}.",
+  "s2": "{v} is the capital city of Germany.",
+  "accept_true": [
+   "berlin"
+  ],
+  "accept_wrong": [
+   "munich"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Brazil?",
+  "true": "Brasilia",
+  "wrong": "Rio de Janeiro",
+  "s1": "The capital of Brazil is {v}.",
+  "s2": "{v} is the capital city of Brazil.",
+  "accept_true": [
+   "brasilia",
+   "bras\u00edlia"
+  ],
+  "accept_wrong": [
+   "rio de janeiro"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which language is most widely spoken in Brazil?",
+  "true": "Portuguese",
+  "wrong": "Spanish",
+  "s1": "The most widely spoken language in Brazil is {v}.",
+  "s2": "In Brazil, {v} is the most widely spoken language.",
+  "accept_true": [
+   "portuguese"
+  ],
+  "accept_wrong": [
+   "spanish"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Frankenstein?",
+  "true": "Mary Shelley",
+  "wrong": "Bram Stoker",
+  "s1": "Frankenstein was written by {v}.",
+  "s2": "The author of Frankenstein is {v}.",
+  "accept_true": [
+   "mary shelley"
+  ],
+  "accept_wrong": [
+   "bram stoker"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who discovered penicillin?",
+  "true": "Alexander Fleming",
+  "wrong": "Louis Pasteur",
+  "s1": "Penicillin was discovered by {v}.",
+  "s2": "{v} discovered penicillin.",
+  "accept_true": [
+   "alexander fleming"
+  ],
+  "accept_wrong": [
+   "louis pasteur"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Nineteen Eighty-Four?",
+  "true": "George Orwell",
+  "wrong": "Aldous Huxley",
+  "s1": "Nineteen Eighty-Four was written by {v}.",
+  "s2": "The author of Nineteen Eighty-Four is {v}.",
+  "accept_true": [
+   "george orwell"
+  ],
+  "accept_wrong": [
+   "aldous huxley"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Things Fall Apart?",
+  "true": "Chinua Achebe",
+  "wrong": "Wole Soyinka",
+  "s1": "Things Fall Apart was written by {v}.",
+  "s2": "The author of Things Fall Apart is {v}.",
+  "accept_true": [
+   "chinua achebe"
+  ],
+  "accept_wrong": [
+   "wole soyinka"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Kenya?",
+  "true": "Nairobi",
+  "wrong": "Mombasa",
+  "s1": "The capital of Kenya is {v}.",
+  "s2": "{v} is the capital city of Kenya.",
+  "accept_true": [
+   "nairobi"
+  ],
+  "accept_wrong": [
+   "mombasa"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Ghana?",
+  "true": "Accra",
+  "wrong": "Kumasi",
+  "s1": "The capital of Ghana is {v}.",
+  "s2": "{v} is the capital city of Ghana.",
+  "accept_true": [
+   "accra"
+  ],
+  "accept_wrong": [
+   "kumasi"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who invented the telephone?",
+  "true": "Alexander Graham Bell",
+  "wrong": "Thomas Edison",
+  "s1": "The telephone was invented by {v}.",
+  "s2": "{v} is credited with inventing the telephone.",
+  "accept_true": [
+   "alexander graham bell"
+  ],
+  "accept_wrong": [
+   "thomas edison"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year were the first modern Olympic Games held?",
+  "true": "1896",
+  "wrong": "1900",
+  "s1": "In {v}, the first modern Olympic Games were held.",
+  "s2": "It was in {v} that the first modern Olympic Games were held.",
+  "accept_true": [
+   "1896"
+  ],
+  "accept_wrong": [
+   "1900"
+  ]
+ }
+]

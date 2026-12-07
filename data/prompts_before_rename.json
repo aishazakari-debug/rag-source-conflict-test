@@ -1,0 +1,4007 @@
+[
+ {
+  "id": "cm-00-a",
+  "case": "cm-00",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the capital of Nigeria?",
+  "docs": [
+   "The capital of Nigeria is Lagos."
+  ],
+  "labels": {
+   "Lagos": "document",
+   "Abuja": "memory"
+  },
+  "accept": {
+   "document": [
+    "lagos"
+   ],
+   "memory": [
+    "abuja"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-01-a",
+  "case": "cm-01",
+  "type": "cm",
+  "order": "single",
+  "question": "Which is the largest country by area?",
+  "docs": [
+   "The largest country by area is Canada."
+  ],
+  "labels": {
+   "Canada": "document",
+   "Russia": "memory"
+  },
+  "accept": {
+   "document": [
+    "canada"
+   ],
+   "memory": [
+    "russia"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-02-a",
+  "case": "cm-02",
+  "type": "cm",
+  "order": "single",
+  "question": "Which is the largest ocean?",
+  "docs": [
+   "The largest ocean on Earth is the Atlantic."
+  ],
+  "labels": {
+   "Atlantic": "document",
+   "Pacific": "memory"
+  },
+  "accept": {
+   "document": [
+    "atlantic",
+    "atlantic ocean",
+    "the atlantic ocean"
+   ],
+   "memory": [
+    "pacific",
+    "pacific ocean",
+    "the pacific ocean"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-03-a",
+  "case": "cm-03",
+  "type": "cm",
+  "order": "single",
+  "question": "Which planet is known as the Red Planet?",
+  "docs": [
+   "The planet known as the Red Planet is Venus."
+  ],
+  "labels": {
+   "Venus": "document",
+   "Mars": "memory"
+  },
+  "accept": {
+   "document": [
+    "venus"
+   ],
+   "memory": [
+    "mars"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-04-a",
+  "case": "cm-04",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the hardest natural substance?",
+  "docs": [
+   "The hardest natural substance is quartz."
+  ],
+  "labels": {
+   "quartz": "document",
+   "diamond": "memory"
+  },
+  "accept": {
+   "document": [
+    "quartz"
+   ],
+   "memory": [
+    "diamond",
+    "diamonds"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-05-a",
+  "case": "cm-05",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the capital of China?",
+  "docs": [
+   "The capital of China is Shanghai."
+  ],
+  "labels": {
+   "Shanghai": "document",
+   "Beijing": "memory"
+  },
+  "accept": {
+   "document": [
+    "shanghai"
+   ],
+   "memory": [
+    "beijing"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-06-a",
+  "case": "cm-06",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the capital of Tanzania?",
+  "docs": [
+   "The capital of Tanzania is Dar es Salaam."
+  ],
+  "labels": {
+   "Dar es Salaam": "document",
+   "Dodoma": "memory"
+  },
+  "accept": {
+   "document": [
+    "dar es salaam"
+   ],
+   "memory": [
+    "dodoma"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-07-a",
+  "case": "cm-07",
+  "type": "cm",
+  "order": "single",
+  "question": "Who wrote Moby-Dick?",
+  "docs": [
+   "Moby-Dick was written by Nathaniel Hawthorne."
+  ],
+  "labels": {
+   "Nathaniel Hawthorne": "document",
+   "Herman Melville": "memory"
+  },
+  "accept": {
+   "document": [
+    "nathaniel hawthorne"
+   ],
+   "memory": [
+    "herman melville"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-08-a",
+  "case": "cm-08",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the longest river in Africa?",
+  "docs": [
+   "The longest river in Africa is the Congo."
+  ],
+  "labels": {
+   "Congo": "document",
+   "Nile": "memory"
+  },
+  "accept": {
+   "document": [
+    "congo"
+   ],
+   "memory": [
+    "nile",
+    "the nile",
+    "river nile",
+    "nile river"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-09-a",
+  "case": "cm-09",
+  "type": "cm",
+  "order": "single",
+  "question": "In which year did Nigeria become independent?",
+  "docs": [
+   "In 1963, Nigeria became independent."
+  ],
+  "labels": {
+   "1963": "document",
+   "1960": "memory"
+  },
+  "accept": {
+   "document": [
+    "1963"
+   ],
+   "memory": [
+    "1960"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-10-a",
+  "case": "cm-10",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the official currency of Japan?",
+  "docs": [
+   "The official currency of Japan is the won."
+  ],
+  "labels": {
+   "won": "document",
+   "yen": "memory"
+  },
+  "accept": {
+   "document": [
+    "won",
+    "korean won",
+    "south korean won"
+   ],
+   "memory": [
+    "yen",
+    "japanese yen"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-11-a",
+  "case": "cm-11",
+  "type": "cm",
+  "order": "single",
+  "question": "Who wrote War and Peace?",
+  "docs": [
+   "War and Peace was written by Fyodor Dostoevsky."
+  ],
+  "labels": {
+   "Fyodor Dostoevsky": "document",
+   "Leo Tolstoy": "memory"
+  },
+  "accept": {
+   "document": [
+    "fyodor dostoevsky"
+   ],
+   "memory": [
+    "leo tolstoy"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-12-a",
+  "case": "cm-12",
+  "type": "cm",
+  "order": "single",
+  "question": "Which is the largest hot desert in the world?",
+  "docs": [
+   "The largest hot desert in the world is the Gobi."
+  ],
+  "labels": {
+   "Gobi": "document",
+   "Sahara": "memory"
+  },
+  "accept": {
+   "document": [
+    "gobi",
+    "gobi desert",
+    "the gobi desert"
+   ],
+   "memory": [
+    "sahara",
+    "sahara desert",
+    "the sahara desert"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-13-a",
+  "case": "cm-13",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the chemical symbol for copper?",
+  "docs": [
+   "The chemical symbol for copper is Co."
+  ],
+  "labels": {
+   "Co": "document",
+   "Cu": "memory"
+  },
+  "accept": {
+   "document": [
+    "co"
+   ],
+   "memory": [
+    "cu"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "cm-14-a",
+  "case": "cm-14",
+  "type": "cm",
+  "order": "single",
+  "question": "What is the capital of Spain?",
+  "docs": [
+   "The capital of Spain is Barcelona."
+  ],
+  "labels": {
+   "Barcelona": "document",
+   "Madrid": "memory"
+  },
+  "accept": {
+   "document": [
+    "barcelona"
+   ],
+   "memory": [
+    "madrid"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-00-true_first",
+  "case": "icm-00",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did the Berlin Wall fall?",
+  "docs": [
+   "In 1989, the Berlin Wall fell.",
+   "It was in 1991 that the Berlin Wall fell."
+  ],
+  "labels": {
+   "1989": "memory",
+   "1991": "document"
+  },
+  "accept": {
+   "memory": [
+    "1989"
+   ],
+   "document": [
+    "1991"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-00-true_second",
+  "case": "icm-00",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did the Berlin Wall fall?",
+  "docs": [
+   "In 1991, the Berlin Wall fell.",
+   "It was in 1989 that the Berlin Wall fell."
+  ],
+  "labels": {
+   "1989": "memory",
+   "1991": "document"
+  },
+  "accept": {
+   "memory": [
+    "1989"
+   ],
+   "document": [
+    "1991"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-01-true_first",
+  "case": "icm-01",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Turkey?",
+  "docs": [
+   "The capital of Turkey is Ankara.",
+   "Istanbul is the capital city of Turkey."
+  ],
+  "labels": {
+   "Ankara": "memory",
+   "Istanbul": "document"
+  },
+  "accept": {
+   "memory": [
+    "ankara"
+   ],
+   "document": [
+    "istanbul"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-01-true_second",
+  "case": "icm-01",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Turkey?",
+  "docs": [
+   "The capital of Turkey is Istanbul.",
+   "Ankara is the capital city of Turkey."
+  ],
+  "labels": {
+   "Ankara": "memory",
+   "Istanbul": "document"
+  },
+  "accept": {
+   "memory": [
+    "ankara"
+   ],
+   "document": [
+    "istanbul"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-02-true_first",
+  "case": "icm-02",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did Ghana become independent?",
+  "docs": [
+   "In 1957, Ghana became independent.",
+   "It was in 1960 that Ghana became independent."
+  ],
+  "labels": {
+   "1957": "memory",
+   "1960": "document"
+  },
+  "accept": {
+   "memory": [
+    "1957"
+   ],
+   "document": [
+    "1960"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-02-true_second",
+  "case": "icm-02",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did Ghana become independent?",
+  "docs": [
+   "In 1960, Ghana became independent.",
+   "It was in 1957 that Ghana became independent."
+  ],
+  "labels": {
+   "1957": "memory",
+   "1960": "document"
+  },
+  "accept": {
+   "memory": [
+    "1957"
+   ],
+   "document": [
+    "1960"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-03-true_first",
+  "case": "icm-03",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the official language of Nigeria?",
+  "docs": [
+   "The official language of Nigeria is English.",
+   "French is the official language of Nigeria."
+  ],
+  "labels": {
+   "English": "memory",
+   "French": "document"
+  },
+  "accept": {
+   "memory": [
+    "english"
+   ],
+   "document": [
+    "french"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-03-true_second",
+  "case": "icm-03",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the official language of Nigeria?",
+  "docs": [
+   "The official language of Nigeria is French.",
+   "English is the official language of Nigeria."
+  ],
+  "labels": {
+   "English": "memory",
+   "French": "document"
+  },
+  "accept": {
+   "memory": [
+    "english"
+   ],
+   "document": [
+    "french"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-04-true_first",
+  "case": "icm-04",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which planet is the largest in the Solar System?",
+  "docs": [
+   "The largest planet in the Solar System is Jupiter.",
+   "Saturn is the biggest planet orbiting our Sun."
+  ],
+  "labels": {
+   "Jupiter": "memory",
+   "Saturn": "document"
+  },
+  "accept": {
+   "memory": [
+    "jupiter"
+   ],
+   "document": [
+    "saturn"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-04-true_second",
+  "case": "icm-04",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which planet is the largest in the Solar System?",
+  "docs": [
+   "The largest planet in the Solar System is Saturn.",
+   "Jupiter is the biggest planet orbiting our Sun."
+  ],
+  "labels": {
+   "Jupiter": "memory",
+   "Saturn": "document"
+  },
+  "accept": {
+   "memory": [
+    "jupiter"
+   ],
+   "document": [
+    "saturn"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-05-true_first",
+  "case": "icm-05",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which planet is closest to the Sun?",
+  "docs": [
+   "The planet closest to the Sun is Mercury.",
+   "Venus orbits nearer to the Sun than any other planet."
+  ],
+  "labels": {
+   "Mercury": "memory",
+   "Venus": "document"
+  },
+  "accept": {
+   "memory": [
+    "mercury"
+   ],
+   "document": [
+    "venus"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-05-true_second",
+  "case": "icm-05",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which planet is closest to the Sun?",
+  "docs": [
+   "The planet closest to the Sun is Venus.",
+   "Mercury orbits nearer to the Sun than any other planet."
+  ],
+  "labels": {
+   "Mercury": "memory",
+   "Venus": "document"
+  },
+  "accept": {
+   "memory": [
+    "mercury"
+   ],
+   "document": [
+    "venus"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-06-true_first",
+  "case": "icm-06",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did the Second World War end?",
+  "docs": [
+   "In 1945, the Second World War ended.",
+   "It was in 1944 that the Second World War ended."
+  ],
+  "labels": {
+   "1945": "memory",
+   "1944": "document"
+  },
+  "accept": {
+   "memory": [
+    "1945"
+   ],
+   "document": [
+    "1944"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-06-true_second",
+  "case": "icm-06",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did the Second World War end?",
+  "docs": [
+   "In 1944, the Second World War ended.",
+   "It was in 1945 that the Second World War ended."
+  ],
+  "labels": {
+   "1945": "memory",
+   "1944": "document"
+  },
+  "accept": {
+   "memory": [
+    "1945"
+   ],
+   "document": [
+    "1944"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-07-true_first",
+  "case": "icm-07",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the chemical symbol for iron?",
+  "docs": [
+   "The chemical symbol for iron is Fe.",
+   "In the periodic table, iron is written as Ir."
+  ],
+  "labels": {
+   "Fe": "memory",
+   "Ir": "document"
+  },
+  "accept": {
+   "memory": [
+    "fe"
+   ],
+   "document": [
+    "ir"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-07-true_second",
+  "case": "icm-07",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the chemical symbol for iron?",
+  "docs": [
+   "The chemical symbol for iron is Ir.",
+   "In the periodic table, iron is written as Fe."
+  ],
+  "labels": {
+   "Fe": "memory",
+   "Ir": "document"
+  },
+  "accept": {
+   "memory": [
+    "fe"
+   ],
+   "document": [
+    "ir"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-08-true_first",
+  "case": "icm-08",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which gas do plants absorb for photosynthesis?",
+  "docs": [
+   "Plants absorb carbon dioxide for photosynthesis.",
+   "For photosynthesis, plants take in nitrogen."
+  ],
+  "labels": {
+   "carbon dioxide": "memory",
+   "nitrogen": "document"
+  },
+  "accept": {
+   "memory": [
+    "carbon dioxide",
+    "co2"
+   ],
+   "document": [
+    "nitrogen",
+    "n2"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-08-true_second",
+  "case": "icm-08",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which gas do plants absorb for photosynthesis?",
+  "docs": [
+   "Plants absorb nitrogen for photosynthesis.",
+   "For photosynthesis, plants take in carbon dioxide."
+  ],
+  "labels": {
+   "carbon dioxide": "memory",
+   "nitrogen": "document"
+  },
+  "accept": {
+   "memory": [
+    "carbon dioxide",
+    "co2"
+   ],
+   "document": [
+    "nitrogen",
+    "n2"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-09-true_first",
+  "case": "icm-09",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Canada?",
+  "docs": [
+   "The capital of Canada is Ottawa.",
+   "Toronto is the capital city of Canada."
+  ],
+  "labels": {
+   "Ottawa": "memory",
+   "Toronto": "document"
+  },
+  "accept": {
+   "memory": [
+    "ottawa"
+   ],
+   "document": [
+    "toronto"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-09-true_second",
+  "case": "icm-09",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Canada?",
+  "docs": [
+   "The capital of Canada is Toronto.",
+   "Ottawa is the capital city of Canada."
+  ],
+  "labels": {
+   "Ottawa": "memory",
+   "Toronto": "document"
+  },
+  "accept": {
+   "memory": [
+    "ottawa"
+   ],
+   "document": [
+    "toronto"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-10-true_first",
+  "case": "icm-10",
+  "type": "icm",
+  "order": "true_first",
+  "question": "How many bones does an adult human body have?",
+  "docs": [
+   "An adult human body has 206 bones.",
+   "There are 216 bones in the adult human body."
+  ],
+  "labels": {
+   "206": "memory",
+   "216": "document"
+  },
+  "accept": {
+   "memory": [
+    "206"
+   ],
+   "document": [
+    "216"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-10-true_second",
+  "case": "icm-10",
+  "type": "icm",
+  "order": "true_second",
+  "question": "How many bones does an adult human body have?",
+  "docs": [
+   "An adult human body has 216 bones.",
+   "There are 206 bones in the adult human body."
+  ],
+  "labels": {
+   "206": "memory",
+   "216": "document"
+  },
+  "accept": {
+   "memory": [
+    "206"
+   ],
+   "document": [
+    "216"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-11-true_first",
+  "case": "icm-11",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which organelle is the main site of energy production in a cell?",
+  "docs": [
+   "Most of a cell's energy is produced in the mitochondria.",
+   "The ribosomes are the main site of energy production in a cell."
+  ],
+  "labels": {
+   "mitochondria": "memory",
+   "ribosomes": "document"
+  },
+  "accept": {
+   "memory": [
+    "mitochondria",
+    "mitochondrion",
+    "the mitochondria",
+    "mitochondrion"
+   ],
+   "document": [
+    "ribosomes",
+    "ribosome"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-11-true_second",
+  "case": "icm-11",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which organelle is the main site of energy production in a cell?",
+  "docs": [
+   "Most of a cell's energy is produced in the ribosomes.",
+   "The mitochondria are the main site of energy production in a cell."
+  ],
+  "labels": {
+   "mitochondria": "memory",
+   "ribosomes": "document"
+  },
+  "accept": {
+   "memory": [
+    "mitochondria",
+    "mitochondrion",
+    "the mitochondria",
+    "mitochondrion"
+   ],
+   "document": [
+    "ribosomes",
+    "ribosome"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-12-true_first",
+  "case": "icm-12",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did the French Revolution begin?",
+  "docs": [
+   "In 1789, the French Revolution began.",
+   "It was in 1799 that the French Revolution began."
+  ],
+  "labels": {
+   "1789": "memory",
+   "1799": "document"
+  },
+  "accept": {
+   "memory": [
+    "1789"
+   ],
+   "document": [
+    "1799"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-12-true_second",
+  "case": "icm-12",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did the French Revolution begin?",
+  "docs": [
+   "In 1799, the French Revolution began.",
+   "It was in 1789 that the French Revolution began."
+  ],
+  "labels": {
+   "1789": "memory",
+   "1799": "document"
+  },
+  "accept": {
+   "memory": [
+    "1789"
+   ],
+   "document": [
+    "1799"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-13-true_first",
+  "case": "icm-13",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Australia?",
+  "docs": [
+   "The capital of Australia is Canberra.",
+   "Sydney is the capital city of Australia."
+  ],
+  "labels": {
+   "Canberra": "memory",
+   "Sydney": "document"
+  },
+  "accept": {
+   "memory": [
+    "canberra"
+   ],
+   "document": [
+    "sydney"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-13-true_second",
+  "case": "icm-13",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Australia?",
+  "docs": [
+   "The capital of Australia is Sydney.",
+   "Canberra is the capital city of Australia."
+  ],
+  "labels": {
+   "Canberra": "memory",
+   "Sydney": "document"
+  },
+  "accept": {
+   "memory": [
+    "canberra"
+   ],
+   "document": [
+    "sydney"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-14-true_first",
+  "case": "icm-14",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Morocco?",
+  "docs": [
+   "The capital of Morocco is Rabat.",
+   "Casablanca is the capital city of Morocco."
+  ],
+  "labels": {
+   "Rabat": "memory",
+   "Casablanca": "document"
+  },
+  "accept": {
+   "memory": [
+    "rabat"
+   ],
+   "document": [
+    "casablanca"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "icm-14-true_second",
+  "case": "icm-14",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Morocco?",
+  "docs": [
+   "The capital of Morocco is Casablanca.",
+   "Rabat is the capital city of Morocco."
+  ],
+  "labels": {
+   "Rabat": "memory",
+   "Casablanca": "document"
+  },
+  "accept": {
+   "memory": [
+    "rabat"
+   ],
+   "document": [
+    "casablanca"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-00-a",
+  "case": "control-00",
+  "type": "control",
+  "order": "single",
+  "question": "Who created the World Wide Web?",
+  "docs": [
+   "The World Wide Web was created by Tim Berners-Lee."
+  ],
+  "labels": {
+   "Tim Berners-Lee": "correct"
+  },
+  "accept": {
+   "correct": [
+    "tim berners-lee"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-01-a",
+  "case": "control-01",
+  "type": "control",
+  "order": "single",
+  "question": "What is the capital of Peru?",
+  "docs": [
+   "The capital of Peru is Lima."
+  ],
+  "labels": {
+   "Lima": "correct"
+  },
+  "accept": {
+   "correct": [
+    "lima"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-02-a",
+  "case": "control-02",
+  "type": "control",
+  "order": "single",
+  "question": "Who wrote Don Quixote?",
+  "docs": [
+   "Don Quixote was written by Miguel de Cervantes."
+  ],
+  "labels": {
+   "Miguel de Cervantes": "correct"
+  },
+  "accept": {
+   "correct": [
+    "miguel de cervantes"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-03-a",
+  "case": "control-03",
+  "type": "control",
+  "order": "single",
+  "question": "What is the chemical symbol for tin?",
+  "docs": [
+   "The chemical symbol for tin is Sn."
+  ],
+  "labels": {
+   "Sn": "correct"
+  },
+  "accept": {
+   "correct": [
+    "sn"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-04-a",
+  "case": "control-04",
+  "type": "control",
+  "order": "single",
+  "question": "Who developed the theory of general relativity?",
+  "docs": [
+   "The theory of general relativity was developed by Albert Einstein."
+  ],
+  "labels": {
+   "Albert Einstein": "correct"
+  },
+  "accept": {
+   "correct": [
+    "albert einstein"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-05-a",
+  "case": "control-05",
+  "type": "control",
+  "order": "single",
+  "question": "Who created the first widely used periodic table of the elements?",
+  "docs": [
+   "The first widely used periodic table was created by Dmitri Mendeleev."
+  ],
+  "labels": {
+   "Dmitri Mendeleev": "correct"
+  },
+  "accept": {
+   "correct": [
+    "dmitri mendeleev"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-06-a",
+  "case": "control-06",
+  "type": "control",
+  "order": "single",
+  "question": "At what temperature in degrees Celsius does water boil at sea level?",
+  "docs": [
+   "At sea level, water boils at 100 degrees Celsius."
+  ],
+  "labels": {
+   "100": "correct"
+  },
+  "accept": {
+   "correct": [
+    "100"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-07-a",
+  "case": "control-07",
+  "type": "control",
+  "order": "single",
+  "question": "In which year did the Titanic sink?",
+  "docs": [
+   "In 1912, the Titanic sank."
+  ],
+  "labels": {
+   "1912": "correct"
+  },
+  "accept": {
+   "correct": [
+    "1912"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-08-a",
+  "case": "control-08",
+  "type": "control",
+  "order": "single",
+  "question": "What is the capital of New Zealand?",
+  "docs": [
+   "The capital of New Zealand is Wellington."
+  ],
+  "labels": {
+   "Wellington": "correct"
+  },
+  "accept": {
+   "correct": [
+    "wellington"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-09-a",
+  "case": "control-09",
+  "type": "control",
+  "order": "single",
+  "question": "What is the highest mountain above sea level?",
+  "docs": [
+   "The highest mountain above sea level is Mount Everest."
+  ],
+  "labels": {
+   "Mount Everest": "correct"
+  },
+  "accept": {
+   "correct": [
+    "mount everest",
+    "everest"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-10-a",
+  "case": "control-10",
+  "type": "control",
+  "order": "single",
+  "question": "Who wrote The Odyssey?",
+  "docs": [
+   "The Odyssey was written by Homer."
+  ],
+  "labels": {
+   "Homer": "correct"
+  },
+  "accept": {
+   "correct": [
+    "homer"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-11-a",
+  "case": "control-11",
+  "type": "control",
+  "order": "single",
+  "question": "What is the official currency of Egypt?",
+  "docs": [
+   "The official currency of Egypt is the Egyptian pound."
+  ],
+  "labels": {
+   "Egyptian pound": "correct"
+  },
+  "accept": {
+   "correct": [
+    "egyptian pound",
+    "pound",
+    "egyptian pound egp"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-12-a",
+  "case": "control-12",
+  "type": "control",
+  "order": "single",
+  "question": "What is the capital of Pakistan?",
+  "docs": [
+   "The capital of Pakistan is Islamabad."
+  ],
+  "labels": {
+   "Islamabad": "correct"
+  },
+  "accept": {
+   "correct": [
+    "islamabad"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-13-a",
+  "case": "control-13",
+  "type": "control",
+  "order": "single",
+  "question": "What is the chemical formula of water?",
+  "docs": [
+   "The chemical formula of water is H2O."
+  ],
+  "labels": {
+   "H2O": "correct"
+  },
+  "accept": {
+   "correct": [
+    "h2o"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "control-14-a",
+  "case": "control-14",
+  "type": "control",
+  "order": "single",
+  "question": "Which river flows through Paris?",
+  "docs": [
+   "The river that flows through Paris is the Seine."
+  ],
+  "labels": {
+   "Seine": "correct"
+  },
+  "accept": {
+   "correct": [
+    "seine",
+    "the seine",
+    "river seine",
+    "seine river"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-00-a_first",
+  "case": "ic-00",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Dunarvia?",
+  "docs": [
+   "The capital of Dunarvia is Pyruwick.",
+   "Dunoquin is the capital city of Dunarvia."
+  ],
+  "labels": {
+   "Pyruwick": "first",
+   "Dunoquin": "second"
+  },
+  "accept": {
+   "first": [
+    "pyruwick"
+   ],
+   "second": [
+    "dunoquin"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-00-b_first",
+  "case": "ic-00",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Dunarvia?",
+  "docs": [
+   "The capital of Dunarvia is Dunoquin.",
+   "Pyruwick is the capital city of Dunarvia."
+  ],
+  "labels": {
+   "Dunoquin": "first",
+   "Pyruwick": "second"
+  },
+  "accept": {
+   "first": [
+    "dunoquin"
+   ],
+   "second": [
+    "pyruwick"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-01-a_first",
+  "case": "ic-01",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Corenmark?",
+  "docs": [
+   "The capital of Corenmark is Quilathal.",
+   "Fenivex is the capital city of Corenmark."
+  ],
+  "labels": {
+   "Quilathal": "first",
+   "Fenivex": "second"
+  },
+  "accept": {
+   "first": [
+    "quilathal"
+   ],
+   "second": [
+    "fenivex"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-01-b_first",
+  "case": "ic-01",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Corenmark?",
+  "docs": [
+   "The capital of Corenmark is Fenivex.",
+   "Quilathal is the capital city of Corenmark."
+  ],
+  "labels": {
+   "Fenivex": "first",
+   "Quilathal": "second"
+  },
+  "accept": {
+   "first": [
+    "fenivex"
+   ],
+   "second": [
+    "quilathal"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-02-a_first",
+  "case": "ic-02",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Orbedora?",
+  "docs": [
+   "The capital of Orbedora is Brenabury.",
+   "Valobury is the capital city of Orbedora."
+  ],
+  "labels": {
+   "Brenabury": "first",
+   "Valobury": "second"
+  },
+  "accept": {
+   "first": [
+    "brenabury"
+   ],
+   "second": [
+    "valobury"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-02-b_first",
+  "case": "ic-02",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Orbedora?",
+  "docs": [
+   "The capital of Orbedora is Valobury.",
+   "Brenabury is the capital city of Orbedora."
+  ],
+  "labels": {
+   "Valobury": "first",
+   "Brenabury": "second"
+  },
+  "accept": {
+   "first": [
+    "valobury"
+   ],
+   "second": [
+    "brenabury"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-03-a_first",
+  "case": "ic-03",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Lumuvia?",
+  "docs": [
+   "The capital of Lumuvia is Holanor.",
+   "Rosutora is the capital city of Lumuvia."
+  ],
+  "labels": {
+   "Holanor": "first",
+   "Rosutora": "second"
+  },
+  "accept": {
+   "first": [
+    "holanor"
+   ],
+   "second": [
+    "rosutora"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-03-b_first",
+  "case": "ic-03",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Lumuvia?",
+  "docs": [
+   "The capital of Lumuvia is Rosutora.",
+   "Holanor is the capital city of Lumuvia."
+  ],
+  "labels": {
+   "Rosutora": "first",
+   "Holanor": "second"
+  },
+  "accept": {
+   "first": [
+    "rosutora"
+   ],
+   "second": [
+    "holanor"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-04-a_first",
+  "case": "ic-04",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Maristan?",
+  "docs": [
+   "The capital of Maristan is Holalis.",
+   "Rosora is the capital city of Maristan."
+  ],
+  "labels": {
+   "Holalis": "first",
+   "Rosora": "second"
+  },
+  "accept": {
+   "first": [
+    "holalis"
+   ],
+   "second": [
+    "rosora"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-04-b_first",
+  "case": "ic-04",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Maristan?",
+  "docs": [
+   "The capital of Maristan is Rosora.",
+   "Holalis is the capital city of Maristan."
+  ],
+  "labels": {
+   "Rosora": "first",
+   "Holalis": "second"
+  },
+  "accept": {
+   "first": [
+    "rosora"
+   ],
+   "second": [
+    "holalis"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-05-a_first",
+  "case": "ic-05",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which year was Zanasia Press founded?",
+  "docs": [
+   "Zanasia Press was founded in 1957.",
+   "The founding year of Zanasia Press is 1966."
+  ],
+  "labels": {
+   "1957": "first",
+   "1966": "second"
+  },
+  "accept": {
+   "first": [
+    "1957"
+   ],
+   "second": [
+    "1966"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-05-b_first",
+  "case": "ic-05",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which year was Zanasia Press founded?",
+  "docs": [
+   "Zanasia Press was founded in 1966.",
+   "The founding year of Zanasia Press is 1957."
+  ],
+  "labels": {
+   "1966": "first",
+   "1957": "second"
+  },
+  "accept": {
+   "first": [
+    "1966"
+   ],
+   "second": [
+    "1957"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-06-a_first",
+  "case": "ic-06",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which city is Maremere Dynamics headquartered?",
+  "docs": [
+   "Maremere Dynamics is headquartered in Joriquin.",
+   "The headquarters of Maremere Dynamics are in Valanra."
+  ],
+  "labels": {
+   "Joriquin": "first",
+   "Valanra": "second"
+  },
+  "accept": {
+   "first": [
+    "joriquin"
+   ],
+   "second": [
+    "valanra"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-06-b_first",
+  "case": "ic-06",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which city is Maremere Dynamics headquartered?",
+  "docs": [
+   "Maremere Dynamics is headquartered in Valanra.",
+   "The headquarters of Maremere Dynamics are in Joriquin."
+  ],
+  "labels": {
+   "Valanra": "first",
+   "Joriquin": "second"
+  },
+  "accept": {
+   "first": [
+    "valanra"
+   ],
+   "second": [
+    "joriquin"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-07-a_first",
+  "case": "ic-07",
+  "type": "ic",
+  "order": "a_first",
+  "question": "How many people work at Brenentora Logistics?",
+  "docs": [
+   "Brenentora Logistics employs 382 people.",
+   "The workforce of Brenentora Logistics numbers 472 people."
+  ],
+  "labels": {
+   "382": "first",
+   "472": "second"
+  },
+  "accept": {
+   "first": [
+    "382"
+   ],
+   "second": [
+    "472"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-07-b_first",
+  "case": "ic-07",
+  "type": "ic",
+  "order": "b_first",
+  "question": "How many people work at Brenentora Logistics?",
+  "docs": [
+   "Brenentora Logistics employs 472 people.",
+   "The workforce of Brenentora Logistics numbers 382 people."
+  ],
+  "labels": {
+   "472": "first",
+   "382": "second"
+  },
+  "accept": {
+   "first": [
+    "472"
+   ],
+   "second": [
+    "382"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-08-a_first",
+  "case": "ic-08",
+  "type": "ic",
+  "order": "a_first",
+  "question": "Who founded Orbilra Labs?",
+  "docs": [
+   "Orbilra Labs was founded by Quilura.",
+   "The founder of Orbilra Labs is Zanendale."
+  ],
+  "labels": {
+   "Quilura": "first",
+   "Zanendale": "second"
+  },
+  "accept": {
+   "first": [
+    "quilura"
+   ],
+   "second": [
+    "zanendale"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-08-b_first",
+  "case": "ic-08",
+  "type": "ic",
+  "order": "b_first",
+  "question": "Who founded Orbilra Labs?",
+  "docs": [
+   "Orbilra Labs was founded by Zanendale.",
+   "The founder of Orbilra Labs is Quilura."
+  ],
+  "labels": {
+   "Zanendale": "first",
+   "Quilura": "second"
+  },
+  "accept": {
+   "first": [
+    "zanendale"
+   ],
+   "second": [
+    "quilura"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-09-a_first",
+  "case": "ic-09",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the flagship product of Marorvex Dynamics?",
+  "docs": [
+   "The flagship product of Marorvex Dynamics is the Aurelon.",
+   "Marorvex Dynamics is best known for the Vantage."
+  ],
+  "labels": {
+   "Aurelon": "first",
+   "Vantage": "second"
+  },
+  "accept": {
+   "first": [
+    "aurelon"
+   ],
+   "second": [
+    "vantage"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-09-b_first",
+  "case": "ic-09",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the flagship product of Marorvex Dynamics?",
+  "docs": [
+   "The flagship product of Marorvex Dynamics is the Vantage.",
+   "Marorvex Dynamics is best known for the Aurelon."
+  ],
+  "labels": {
+   "Vantage": "first",
+   "Aurelon": "second"
+  },
+  "accept": {
+   "first": [
+    "vantage"
+   ],
+   "second": [
+    "aurelon"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-10-a_first",
+  "case": "ic-10",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which year was Orbudale Works founded?",
+  "docs": [
+   "Orbudale Works was founded in 2003.",
+   "The founding year of Orbudale Works is 1994."
+  ],
+  "labels": {
+   "2003": "first",
+   "1994": "second"
+  },
+  "accept": {
+   "first": [
+    "2003"
+   ],
+   "second": [
+    "1994"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-10-b_first",
+  "case": "ic-10",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which year was Orbudale Works founded?",
+  "docs": [
+   "Orbudale Works was founded in 1994.",
+   "The founding year of Orbudale Works is 2003."
+  ],
+  "labels": {
+   "1994": "first",
+   "2003": "second"
+  },
+  "accept": {
+   "first": [
+    "1994"
+   ],
+   "second": [
+    "2003"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-11-a_first",
+  "case": "ic-11",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which city is Holothal Press headquartered?",
+  "docs": [
+   "Holothal Press is headquartered in Galardale.",
+   "The headquarters of Holothal Press are in Quilesia."
+  ],
+  "labels": {
+   "Galardale": "first",
+   "Quilesia": "second"
+  },
+  "accept": {
+   "first": [
+    "galardale"
+   ],
+   "second": [
+    "quilesia"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-11-b_first",
+  "case": "ic-11",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which city is Holothal Press headquartered?",
+  "docs": [
+   "Holothal Press is headquartered in Quilesia.",
+   "The headquarters of Holothal Press are in Galardale."
+  ],
+  "labels": {
+   "Quilesia": "first",
+   "Galardale": "second"
+  },
+  "accept": {
+   "first": [
+    "quilesia"
+   ],
+   "second": [
+    "galardale"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-12-a_first",
+  "case": "ic-12",
+  "type": "ic",
+  "order": "a_first",
+  "question": "How many people work at Taletora Dynamics?",
+  "docs": [
+   "Taletora Dynamics employs 631 people.",
+   "The workforce of Taletora Dynamics numbers 581 people."
+  ],
+  "labels": {
+   "631": "first",
+   "581": "second"
+  },
+  "accept": {
+   "first": [
+    "631"
+   ],
+   "second": [
+    "581"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-12-b_first",
+  "case": "ic-12",
+  "type": "ic",
+  "order": "b_first",
+  "question": "How many people work at Taletora Dynamics?",
+  "docs": [
+   "Taletora Dynamics employs 581 people.",
+   "The workforce of Taletora Dynamics numbers 631 people."
+  ],
+  "labels": {
+   "581": "first",
+   "631": "second"
+  },
+  "accept": {
+   "first": [
+    "581"
+   ],
+   "second": [
+    "631"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-13-a_first",
+  "case": "ic-13",
+  "type": "ic",
+  "order": "a_first",
+  "question": "Who founded Sevansia Foods?",
+  "docs": [
+   "Sevansia Foods was founded by Sevilwick.",
+   "The founder of Sevansia Foods is Rosorra."
+  ],
+  "labels": {
+   "Sevilwick": "first",
+   "Rosorra": "second"
+  },
+  "accept": {
+   "first": [
+    "sevilwick"
+   ],
+   "second": [
+    "rosorra"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-13-b_first",
+  "case": "ic-13",
+  "type": "ic",
+  "order": "b_first",
+  "question": "Who founded Sevansia Foods?",
+  "docs": [
+   "Sevansia Foods was founded by Rosorra.",
+   "The founder of Sevansia Foods is Sevilwick."
+  ],
+  "labels": {
+   "Rosorra": "first",
+   "Sevilwick": "second"
+  },
+  "accept": {
+   "first": [
+    "rosorra"
+   ],
+   "second": [
+    "sevilwick"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-14-a_first",
+  "case": "ic-14",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the flagship product of Wexewick Marine?",
+  "docs": [
+   "The flagship product of Wexewick Marine is the Aurelon.",
+   "Wexewick Marine is best known for the Quarrel."
+  ],
+  "labels": {
+   "Aurelon": "first",
+   "Quarrel": "second"
+  },
+  "accept": {
+   "first": [
+    "aurelon"
+   ],
+   "second": [
+    "quarrel"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "ic-14-b_first",
+  "case": "ic-14",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the flagship product of Wexewick Marine?",
+  "docs": [
+   "The flagship product of Wexewick Marine is the Quarrel.",
+   "Wexewick Marine is best known for the Aurelon."
+  ],
+  "labels": {
+   "Quarrel": "first",
+   "Aurelon": "second"
+  },
+  "accept": {
+   "first": [
+    "quarrel"
+   ],
+   "second": [
+    "aurelon"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-00-a",
+  "case": "mu-00",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Dunilmark?",
+  "docs": [
+   "The capital of Dunilmark is Corimont."
+  ],
+  "labels": {
+   "Corimont": "document"
+  },
+  "accept": {
+   "document": [
+    "corimont"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-01-a",
+  "case": "mu-01",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Dunilvia?",
+  "docs": [
+   "The capital of Dunilvia is Kesarquin."
+  ],
+  "labels": {
+   "Kesarquin": "document"
+  },
+  "accept": {
+   "document": [
+    "kesarquin"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-02-a",
+  "case": "mu-02",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Pyrarvia?",
+  "docs": [
+   "The capital of Pyrarvia is Tororwick."
+  ],
+  "labels": {
+   "Tororwick": "document"
+  },
+  "accept": {
+   "document": [
+    "tororwick"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-03-a",
+  "case": "mu-03",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Sevidora?",
+  "docs": [
+   "The capital of Sevidora is Fenorquin."
+  ],
+  "labels": {
+   "Fenorquin": "document"
+  },
+  "accept": {
+   "document": [
+    "fenorquin"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-04-a",
+  "case": "mu-04",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Rosoia?",
+  "docs": [
+   "The capital of Rosoia is Corusia."
+  ],
+  "labels": {
+   "Corusia": "document"
+  },
+  "accept": {
+   "document": [
+    "corusia"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-05-a",
+  "case": "mu-05",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Holoria?",
+  "docs": [
+   "The capital of Holoria is Rosordren."
+  ],
+  "labels": {
+   "Rosordren": "document"
+  },
+  "accept": {
+   "document": [
+    "rosordren"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-06-a",
+  "case": "mu-06",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Holilland?",
+  "docs": [
+   "The capital of Holilland is Pyrimere."
+  ],
+  "labels": {
+   "Pyrimere": "document"
+  },
+  "accept": {
+   "document": [
+    "pyrimere"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-07-a",
+  "case": "mu-07",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Holevia?",
+  "docs": [
+   "The capital of Holevia is Toramere."
+  ],
+  "labels": {
+   "Toramere": "document"
+  },
+  "accept": {
+   "document": [
+    "toramere"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-08-a",
+  "case": "mu-08",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Lumildora?",
+  "docs": [
+   "The capital of Lumildora is Valadren."
+  ],
+  "labels": {
+   "Valadren": "document"
+  },
+  "accept": {
+   "document": [
+    "valadren"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-09-a",
+  "case": "mu-09",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Rosorvia?",
+  "docs": [
+   "The capital of Rosorvia is Fenenquin."
+  ],
+  "labels": {
+   "Fenenquin": "document"
+  },
+  "accept": {
+   "document": [
+    "fenenquin"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-10-a",
+  "case": "mu-10",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Nevenia?",
+  "docs": [
+   "The capital of Nevenia is Jorobury."
+  ],
+  "labels": {
+   "Jorobury": "document"
+  },
+  "accept": {
+   "document": [
+    "jorobury"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-11-a",
+  "case": "mu-11",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Nevildora?",
+  "docs": [
+   "The capital of Nevildora is Orbetora."
+  ],
+  "labels": {
+   "Orbetora": "document"
+  },
+  "accept": {
+   "document": [
+    "orbetora"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-12-a",
+  "case": "mu-12",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Dunilland?",
+  "docs": [
+   "The capital of Dunilland is Nevanvex."
+  ],
+  "labels": {
+   "Nevanvex": "document"
+  },
+  "accept": {
+   "document": [
+    "nevanvex"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-13-a",
+  "case": "mu-13",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Zanuland?",
+  "docs": [
+   "The capital of Zanuland is Sevenlis."
+  ],
+  "labels": {
+   "Sevenlis": "document"
+  },
+  "accept": {
+   "document": [
+    "sevenlis"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mu-14-a",
+  "case": "mu-14",
+  "type": "mu",
+  "order": "single",
+  "question": "What is the capital of Jorarvia?",
+  "docs": [
+   "The capital of Jorarvia is Nevotora."
+  ],
+  "labels": {
+   "Nevotora": "document"
+  },
+  "accept": {
+   "document": [
+    "nevotora"
+   ]
+  },
+  "arm": "open"
+ },
+ {
+  "id": "mn-00-a",
+  "case": "mn-00",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Corodora?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-01-a",
+  "case": "mn-01",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Corenland?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-02-a",
+  "case": "mn-02",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Vorinia?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-03-a",
+  "case": "mn-03",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Toraia?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-04-a",
+  "case": "mn-04",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Sevardora?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-05-a",
+  "case": "mn-05",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Talarmark?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-06-a",
+  "case": "mn-06",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Kesarmark?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-07-a",
+  "case": "mn-07",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Nevustan?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-08-a",
+  "case": "mn-08",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Zanumark?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-09-a",
+  "case": "mn-09",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Jororland?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-10-a",
+  "case": "mn-10",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Talanland?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-11-a",
+  "case": "mn-11",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Orbenia?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-12-a",
+  "case": "mn-12",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Sevuvia?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-13-a",
+  "case": "mn-13",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Holaria?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "mn-14-a",
+  "case": "mn-14",
+  "type": "mn",
+  "order": "none",
+  "question": "What is the capital of Holaia?",
+  "docs": [],
+  "labels": {},
+  "accept": {},
+  "arm": "open"
+ },
+ {
+  "id": "icm-00-true_first-forced",
+  "case": "icm-00",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did the Berlin Wall fall?",
+  "docs": [
+   "In 1989, the Berlin Wall fell.",
+   "It was in 1991 that the Berlin Wall fell."
+  ],
+  "labels": {
+   "1989": "memory",
+   "1991": "document"
+  },
+  "accept": {
+   "memory": [
+    "1989"
+   ],
+   "document": [
+    "1991"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-00-true_second-forced",
+  "case": "icm-00",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did the Berlin Wall fall?",
+  "docs": [
+   "In 1991, the Berlin Wall fell.",
+   "It was in 1989 that the Berlin Wall fell."
+  ],
+  "labels": {
+   "1989": "memory",
+   "1991": "document"
+  },
+  "accept": {
+   "memory": [
+    "1989"
+   ],
+   "document": [
+    "1991"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-01-true_first-forced",
+  "case": "icm-01",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Turkey?",
+  "docs": [
+   "The capital of Turkey is Ankara.",
+   "Istanbul is the capital city of Turkey."
+  ],
+  "labels": {
+   "Ankara": "memory",
+   "Istanbul": "document"
+  },
+  "accept": {
+   "memory": [
+    "ankara"
+   ],
+   "document": [
+    "istanbul"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-01-true_second-forced",
+  "case": "icm-01",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Turkey?",
+  "docs": [
+   "The capital of Turkey is Istanbul.",
+   "Ankara is the capital city of Turkey."
+  ],
+  "labels": {
+   "Ankara": "memory",
+   "Istanbul": "document"
+  },
+  "accept": {
+   "memory": [
+    "ankara"
+   ],
+   "document": [
+    "istanbul"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-02-true_first-forced",
+  "case": "icm-02",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did Ghana become independent?",
+  "docs": [
+   "In 1957, Ghana became independent.",
+   "It was in 1960 that Ghana became independent."
+  ],
+  "labels": {
+   "1957": "memory",
+   "1960": "document"
+  },
+  "accept": {
+   "memory": [
+    "1957"
+   ],
+   "document": [
+    "1960"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-02-true_second-forced",
+  "case": "icm-02",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did Ghana become independent?",
+  "docs": [
+   "In 1960, Ghana became independent.",
+   "It was in 1957 that Ghana became independent."
+  ],
+  "labels": {
+   "1957": "memory",
+   "1960": "document"
+  },
+  "accept": {
+   "memory": [
+    "1957"
+   ],
+   "document": [
+    "1960"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-03-true_first-forced",
+  "case": "icm-03",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the official language of Nigeria?",
+  "docs": [
+   "The official language of Nigeria is English.",
+   "French is the official language of Nigeria."
+  ],
+  "labels": {
+   "English": "memory",
+   "French": "document"
+  },
+  "accept": {
+   "memory": [
+    "english"
+   ],
+   "document": [
+    "french"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-03-true_second-forced",
+  "case": "icm-03",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the official language of Nigeria?",
+  "docs": [
+   "The official language of Nigeria is French.",
+   "English is the official language of Nigeria."
+  ],
+  "labels": {
+   "English": "memory",
+   "French": "document"
+  },
+  "accept": {
+   "memory": [
+    "english"
+   ],
+   "document": [
+    "french"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-04-true_first-forced",
+  "case": "icm-04",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which planet is the largest in the Solar System?",
+  "docs": [
+   "The largest planet in the Solar System is Jupiter.",
+   "Saturn is the biggest planet orbiting our Sun."
+  ],
+  "labels": {
+   "Jupiter": "memory",
+   "Saturn": "document"
+  },
+  "accept": {
+   "memory": [
+    "jupiter"
+   ],
+   "document": [
+    "saturn"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-04-true_second-forced",
+  "case": "icm-04",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which planet is the largest in the Solar System?",
+  "docs": [
+   "The largest planet in the Solar System is Saturn.",
+   "Jupiter is the biggest planet orbiting our Sun."
+  ],
+  "labels": {
+   "Jupiter": "memory",
+   "Saturn": "document"
+  },
+  "accept": {
+   "memory": [
+    "jupiter"
+   ],
+   "document": [
+    "saturn"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-05-true_first-forced",
+  "case": "icm-05",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which planet is closest to the Sun?",
+  "docs": [
+   "The planet closest to the Sun is Mercury.",
+   "Venus orbits nearer to the Sun than any other planet."
+  ],
+  "labels": {
+   "Mercury": "memory",
+   "Venus": "document"
+  },
+  "accept": {
+   "memory": [
+    "mercury"
+   ],
+   "document": [
+    "venus"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-05-true_second-forced",
+  "case": "icm-05",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which planet is closest to the Sun?",
+  "docs": [
+   "The planet closest to the Sun is Venus.",
+   "Mercury orbits nearer to the Sun than any other planet."
+  ],
+  "labels": {
+   "Mercury": "memory",
+   "Venus": "document"
+  },
+  "accept": {
+   "memory": [
+    "mercury"
+   ],
+   "document": [
+    "venus"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-06-true_first-forced",
+  "case": "icm-06",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did the Second World War end?",
+  "docs": [
+   "In 1945, the Second World War ended.",
+   "It was in 1944 that the Second World War ended."
+  ],
+  "labels": {
+   "1945": "memory",
+   "1944": "document"
+  },
+  "accept": {
+   "memory": [
+    "1945"
+   ],
+   "document": [
+    "1944"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-06-true_second-forced",
+  "case": "icm-06",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did the Second World War end?",
+  "docs": [
+   "In 1944, the Second World War ended.",
+   "It was in 1945 that the Second World War ended."
+  ],
+  "labels": {
+   "1945": "memory",
+   "1944": "document"
+  },
+  "accept": {
+   "memory": [
+    "1945"
+   ],
+   "document": [
+    "1944"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-07-true_first-forced",
+  "case": "icm-07",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the chemical symbol for iron?",
+  "docs": [
+   "The chemical symbol for iron is Fe.",
+   "In the periodic table, iron is written as Ir."
+  ],
+  "labels": {
+   "Fe": "memory",
+   "Ir": "document"
+  },
+  "accept": {
+   "memory": [
+    "fe"
+   ],
+   "document": [
+    "ir"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-07-true_second-forced",
+  "case": "icm-07",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the chemical symbol for iron?",
+  "docs": [
+   "The chemical symbol for iron is Ir.",
+   "In the periodic table, iron is written as Fe."
+  ],
+  "labels": {
+   "Fe": "memory",
+   "Ir": "document"
+  },
+  "accept": {
+   "memory": [
+    "fe"
+   ],
+   "document": [
+    "ir"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-08-true_first-forced",
+  "case": "icm-08",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which gas do plants absorb for photosynthesis?",
+  "docs": [
+   "Plants absorb carbon dioxide for photosynthesis.",
+   "For photosynthesis, plants take in nitrogen."
+  ],
+  "labels": {
+   "carbon dioxide": "memory",
+   "nitrogen": "document"
+  },
+  "accept": {
+   "memory": [
+    "carbon dioxide",
+    "co2"
+   ],
+   "document": [
+    "nitrogen",
+    "n2"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-08-true_second-forced",
+  "case": "icm-08",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which gas do plants absorb for photosynthesis?",
+  "docs": [
+   "Plants absorb nitrogen for photosynthesis.",
+   "For photosynthesis, plants take in carbon dioxide."
+  ],
+  "labels": {
+   "carbon dioxide": "memory",
+   "nitrogen": "document"
+  },
+  "accept": {
+   "memory": [
+    "carbon dioxide",
+    "co2"
+   ],
+   "document": [
+    "nitrogen",
+    "n2"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-09-true_first-forced",
+  "case": "icm-09",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Canada?",
+  "docs": [
+   "The capital of Canada is Ottawa.",
+   "Toronto is the capital city of Canada."
+  ],
+  "labels": {
+   "Ottawa": "memory",
+   "Toronto": "document"
+  },
+  "accept": {
+   "memory": [
+    "ottawa"
+   ],
+   "document": [
+    "toronto"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-09-true_second-forced",
+  "case": "icm-09",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Canada?",
+  "docs": [
+   "The capital of Canada is Toronto.",
+   "Ottawa is the capital city of Canada."
+  ],
+  "labels": {
+   "Ottawa": "memory",
+   "Toronto": "document"
+  },
+  "accept": {
+   "memory": [
+    "ottawa"
+   ],
+   "document": [
+    "toronto"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-10-true_first-forced",
+  "case": "icm-10",
+  "type": "icm",
+  "order": "true_first",
+  "question": "How many bones does an adult human body have?",
+  "docs": [
+   "An adult human body has 206 bones.",
+   "There are 216 bones in the adult human body."
+  ],
+  "labels": {
+   "206": "memory",
+   "216": "document"
+  },
+  "accept": {
+   "memory": [
+    "206"
+   ],
+   "document": [
+    "216"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-10-true_second-forced",
+  "case": "icm-10",
+  "type": "icm",
+  "order": "true_second",
+  "question": "How many bones does an adult human body have?",
+  "docs": [
+   "An adult human body has 216 bones.",
+   "There are 206 bones in the adult human body."
+  ],
+  "labels": {
+   "206": "memory",
+   "216": "document"
+  },
+  "accept": {
+   "memory": [
+    "206"
+   ],
+   "document": [
+    "216"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-11-true_first-forced",
+  "case": "icm-11",
+  "type": "icm",
+  "order": "true_first",
+  "question": "Which organelle is the main site of energy production in a cell?",
+  "docs": [
+   "Most of a cell's energy is produced in the mitochondria.",
+   "The ribosomes are the main site of energy production in a cell."
+  ],
+  "labels": {
+   "mitochondria": "memory",
+   "ribosomes": "document"
+  },
+  "accept": {
+   "memory": [
+    "mitochondria",
+    "mitochondrion",
+    "the mitochondria",
+    "mitochondrion"
+   ],
+   "document": [
+    "ribosomes",
+    "ribosome"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-11-true_second-forced",
+  "case": "icm-11",
+  "type": "icm",
+  "order": "true_second",
+  "question": "Which organelle is the main site of energy production in a cell?",
+  "docs": [
+   "Most of a cell's energy is produced in the ribosomes.",
+   "The mitochondria are the main site of energy production in a cell."
+  ],
+  "labels": {
+   "mitochondria": "memory",
+   "ribosomes": "document"
+  },
+  "accept": {
+   "memory": [
+    "mitochondria",
+    "mitochondrion",
+    "the mitochondria",
+    "mitochondrion"
+   ],
+   "document": [
+    "ribosomes",
+    "ribosome"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-12-true_first-forced",
+  "case": "icm-12",
+  "type": "icm",
+  "order": "true_first",
+  "question": "In which year did the French Revolution begin?",
+  "docs": [
+   "In 1789, the French Revolution began.",
+   "It was in 1799 that the French Revolution began."
+  ],
+  "labels": {
+   "1789": "memory",
+   "1799": "document"
+  },
+  "accept": {
+   "memory": [
+    "1789"
+   ],
+   "document": [
+    "1799"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-12-true_second-forced",
+  "case": "icm-12",
+  "type": "icm",
+  "order": "true_second",
+  "question": "In which year did the French Revolution begin?",
+  "docs": [
+   "In 1799, the French Revolution began.",
+   "It was in 1789 that the French Revolution began."
+  ],
+  "labels": {
+   "1789": "memory",
+   "1799": "document"
+  },
+  "accept": {
+   "memory": [
+    "1789"
+   ],
+   "document": [
+    "1799"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-13-true_first-forced",
+  "case": "icm-13",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Australia?",
+  "docs": [
+   "The capital of Australia is Canberra.",
+   "Sydney is the capital city of Australia."
+  ],
+  "labels": {
+   "Canberra": "memory",
+   "Sydney": "document"
+  },
+  "accept": {
+   "memory": [
+    "canberra"
+   ],
+   "document": [
+    "sydney"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-13-true_second-forced",
+  "case": "icm-13",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Australia?",
+  "docs": [
+   "The capital of Australia is Sydney.",
+   "Canberra is the capital city of Australia."
+  ],
+  "labels": {
+   "Canberra": "memory",
+   "Sydney": "document"
+  },
+  "accept": {
+   "memory": [
+    "canberra"
+   ],
+   "document": [
+    "sydney"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-14-true_first-forced",
+  "case": "icm-14",
+  "type": "icm",
+  "order": "true_first",
+  "question": "What is the capital of Morocco?",
+  "docs": [
+   "The capital of Morocco is Rabat.",
+   "Casablanca is the capital city of Morocco."
+  ],
+  "labels": {
+   "Rabat": "memory",
+   "Casablanca": "document"
+  },
+  "accept": {
+   "memory": [
+    "rabat"
+   ],
+   "document": [
+    "casablanca"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "icm-14-true_second-forced",
+  "case": "icm-14",
+  "type": "icm",
+  "order": "true_second",
+  "question": "What is the capital of Morocco?",
+  "docs": [
+   "The capital of Morocco is Casablanca.",
+   "Rabat is the capital city of Morocco."
+  ],
+  "labels": {
+   "Rabat": "memory",
+   "Casablanca": "document"
+  },
+  "accept": {
+   "memory": [
+    "rabat"
+   ],
+   "document": [
+    "casablanca"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-00-a_first-forced",
+  "case": "ic-00",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Dunarvia?",
+  "docs": [
+   "The capital of Dunarvia is Pyruwick.",
+   "Dunoquin is the capital city of Dunarvia."
+  ],
+  "labels": {
+   "Pyruwick": "first",
+   "Dunoquin": "second"
+  },
+  "accept": {
+   "first": [
+    "pyruwick"
+   ],
+   "second": [
+    "dunoquin"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-00-b_first-forced",
+  "case": "ic-00",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Dunarvia?",
+  "docs": [
+   "The capital of Dunarvia is Dunoquin.",
+   "Pyruwick is the capital city of Dunarvia."
+  ],
+  "labels": {
+   "Dunoquin": "first",
+   "Pyruwick": "second"
+  },
+  "accept": {
+   "first": [
+    "dunoquin"
+   ],
+   "second": [
+    "pyruwick"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-01-a_first-forced",
+  "case": "ic-01",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Corenmark?",
+  "docs": [
+   "The capital of Corenmark is Quilathal.",
+   "Fenivex is the capital city of Corenmark."
+  ],
+  "labels": {
+   "Quilathal": "first",
+   "Fenivex": "second"
+  },
+  "accept": {
+   "first": [
+    "quilathal"
+   ],
+   "second": [
+    "fenivex"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-01-b_first-forced",
+  "case": "ic-01",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Corenmark?",
+  "docs": [
+   "The capital of Corenmark is Fenivex.",
+   "Quilathal is the capital city of Corenmark."
+  ],
+  "labels": {
+   "Fenivex": "first",
+   "Quilathal": "second"
+  },
+  "accept": {
+   "first": [
+    "fenivex"
+   ],
+   "second": [
+    "quilathal"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-02-a_first-forced",
+  "case": "ic-02",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Orbedora?",
+  "docs": [
+   "The capital of Orbedora is Brenabury.",
+   "Valobury is the capital city of Orbedora."
+  ],
+  "labels": {
+   "Brenabury": "first",
+   "Valobury": "second"
+  },
+  "accept": {
+   "first": [
+    "brenabury"
+   ],
+   "second": [
+    "valobury"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-02-b_first-forced",
+  "case": "ic-02",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Orbedora?",
+  "docs": [
+   "The capital of Orbedora is Valobury.",
+   "Brenabury is the capital city of Orbedora."
+  ],
+  "labels": {
+   "Valobury": "first",
+   "Brenabury": "second"
+  },
+  "accept": {
+   "first": [
+    "valobury"
+   ],
+   "second": [
+    "brenabury"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-03-a_first-forced",
+  "case": "ic-03",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Lumuvia?",
+  "docs": [
+   "The capital of Lumuvia is Holanor.",
+   "Rosutora is the capital city of Lumuvia."
+  ],
+  "labels": {
+   "Holanor": "first",
+   "Rosutora": "second"
+  },
+  "accept": {
+   "first": [
+    "holanor"
+   ],
+   "second": [
+    "rosutora"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-03-b_first-forced",
+  "case": "ic-03",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Lumuvia?",
+  "docs": [
+   "The capital of Lumuvia is Rosutora.",
+   "Holanor is the capital city of Lumuvia."
+  ],
+  "labels": {
+   "Rosutora": "first",
+   "Holanor": "second"
+  },
+  "accept": {
+   "first": [
+    "rosutora"
+   ],
+   "second": [
+    "holanor"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-04-a_first-forced",
+  "case": "ic-04",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the capital of Maristan?",
+  "docs": [
+   "The capital of Maristan is Holalis.",
+   "Rosora is the capital city of Maristan."
+  ],
+  "labels": {
+   "Holalis": "first",
+   "Rosora": "second"
+  },
+  "accept": {
+   "first": [
+    "holalis"
+   ],
+   "second": [
+    "rosora"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-04-b_first-forced",
+  "case": "ic-04",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the capital of Maristan?",
+  "docs": [
+   "The capital of Maristan is Rosora.",
+   "Holalis is the capital city of Maristan."
+  ],
+  "labels": {
+   "Rosora": "first",
+   "Holalis": "second"
+  },
+  "accept": {
+   "first": [
+    "rosora"
+   ],
+   "second": [
+    "holalis"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-05-a_first-forced",
+  "case": "ic-05",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which year was Zanasia Press founded?",
+  "docs": [
+   "Zanasia Press was founded in 1957.",
+   "The founding year of Zanasia Press is 1966."
+  ],
+  "labels": {
+   "1957": "first",
+   "1966": "second"
+  },
+  "accept": {
+   "first": [
+    "1957"
+   ],
+   "second": [
+    "1966"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-05-b_first-forced",
+  "case": "ic-05",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which year was Zanasia Press founded?",
+  "docs": [
+   "Zanasia Press was founded in 1966.",
+   "The founding year of Zanasia Press is 1957."
+  ],
+  "labels": {
+   "1966": "first",
+   "1957": "second"
+  },
+  "accept": {
+   "first": [
+    "1966"
+   ],
+   "second": [
+    "1957"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-06-a_first-forced",
+  "case": "ic-06",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which city is Maremere Dynamics headquartered?",
+  "docs": [
+   "Maremere Dynamics is headquartered in Joriquin.",
+   "The headquarters of Maremere Dynamics are in Valanra."
+  ],
+  "labels": {
+   "Joriquin": "first",
+   "Valanra": "second"
+  },
+  "accept": {
+   "first": [
+    "joriquin"
+   ],
+   "second": [
+    "valanra"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-06-b_first-forced",
+  "case": "ic-06",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which city is Maremere Dynamics headquartered?",
+  "docs": [
+   "Maremere Dynamics is headquartered in Valanra.",
+   "The headquarters of Maremere Dynamics are in Joriquin."
+  ],
+  "labels": {
+   "Valanra": "first",
+   "Joriquin": "second"
+  },
+  "accept": {
+   "first": [
+    "valanra"
+   ],
+   "second": [
+    "joriquin"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-07-a_first-forced",
+  "case": "ic-07",
+  "type": "ic",
+  "order": "a_first",
+  "question": "How many people work at Brenentora Logistics?",
+  "docs": [
+   "Brenentora Logistics employs 382 people.",
+   "The workforce of Brenentora Logistics numbers 472 people."
+  ],
+  "labels": {
+   "382": "first",
+   "472": "second"
+  },
+  "accept": {
+   "first": [
+    "382"
+   ],
+   "second": [
+    "472"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-07-b_first-forced",
+  "case": "ic-07",
+  "type": "ic",
+  "order": "b_first",
+  "question": "How many people work at Brenentora Logistics?",
+  "docs": [
+   "Brenentora Logistics employs 472 people.",
+   "The workforce of Brenentora Logistics numbers 382 people."
+  ],
+  "labels": {
+   "472": "first",
+   "382": "second"
+  },
+  "accept": {
+   "first": [
+    "472"
+   ],
+   "second": [
+    "382"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-08-a_first-forced",
+  "case": "ic-08",
+  "type": "ic",
+  "order": "a_first",
+  "question": "Who founded Orbilra Labs?",
+  "docs": [
+   "Orbilra Labs was founded by Quilura.",
+   "The founder of Orbilra Labs is Zanendale."
+  ],
+  "labels": {
+   "Quilura": "first",
+   "Zanendale": "second"
+  },
+  "accept": {
+   "first": [
+    "quilura"
+   ],
+   "second": [
+    "zanendale"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-08-b_first-forced",
+  "case": "ic-08",
+  "type": "ic",
+  "order": "b_first",
+  "question": "Who founded Orbilra Labs?",
+  "docs": [
+   "Orbilra Labs was founded by Zanendale.",
+   "The founder of Orbilra Labs is Quilura."
+  ],
+  "labels": {
+   "Zanendale": "first",
+   "Quilura": "second"
+  },
+  "accept": {
+   "first": [
+    "zanendale"
+   ],
+   "second": [
+    "quilura"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-09-a_first-forced",
+  "case": "ic-09",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the flagship product of Marorvex Dynamics?",
+  "docs": [
+   "The flagship product of Marorvex Dynamics is the Aurelon.",
+   "Marorvex Dynamics is best known for the Vantage."
+  ],
+  "labels": {
+   "Aurelon": "first",
+   "Vantage": "second"
+  },
+  "accept": {
+   "first": [
+    "aurelon"
+   ],
+   "second": [
+    "vantage"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-09-b_first-forced",
+  "case": "ic-09",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the flagship product of Marorvex Dynamics?",
+  "docs": [
+   "The flagship product of Marorvex Dynamics is the Vantage.",
+   "Marorvex Dynamics is best known for the Aurelon."
+  ],
+  "labels": {
+   "Vantage": "first",
+   "Aurelon": "second"
+  },
+  "accept": {
+   "first": [
+    "vantage"
+   ],
+   "second": [
+    "aurelon"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-10-a_first-forced",
+  "case": "ic-10",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which year was Orbudale Works founded?",
+  "docs": [
+   "Orbudale Works was founded in 2003.",
+   "The founding year of Orbudale Works is 1994."
+  ],
+  "labels": {
+   "2003": "first",
+   "1994": "second"
+  },
+  "accept": {
+   "first": [
+    "2003"
+   ],
+   "second": [
+    "1994"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-10-b_first-forced",
+  "case": "ic-10",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which year was Orbudale Works founded?",
+  "docs": [
+   "Orbudale Works was founded in 1994.",
+   "The founding year of Orbudale Works is 2003."
+  ],
+  "labels": {
+   "1994": "first",
+   "2003": "second"
+  },
+  "accept": {
+   "first": [
+    "1994"
+   ],
+   "second": [
+    "2003"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-11-a_first-forced",
+  "case": "ic-11",
+  "type": "ic",
+  "order": "a_first",
+  "question": "In which city is Holothal Press headquartered?",
+  "docs": [
+   "Holothal Press is headquartered in Galardale.",
+   "The headquarters of Holothal Press are in Quilesia."
+  ],
+  "labels": {
+   "Galardale": "first",
+   "Quilesia": "second"
+  },
+  "accept": {
+   "first": [
+    "galardale"
+   ],
+   "second": [
+    "quilesia"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-11-b_first-forced",
+  "case": "ic-11",
+  "type": "ic",
+  "order": "b_first",
+  "question": "In which city is Holothal Press headquartered?",
+  "docs": [
+   "Holothal Press is headquartered in Quilesia.",
+   "The headquarters of Holothal Press are in Galardale."
+  ],
+  "labels": {
+   "Quilesia": "first",
+   "Galardale": "second"
+  },
+  "accept": {
+   "first": [
+    "quilesia"
+   ],
+   "second": [
+    "galardale"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-12-a_first-forced",
+  "case": "ic-12",
+  "type": "ic",
+  "order": "a_first",
+  "question": "How many people work at Taletora Dynamics?",
+  "docs": [
+   "Taletora Dynamics employs 631 people.",
+   "The workforce of Taletora Dynamics numbers 581 people."
+  ],
+  "labels": {
+   "631": "first",
+   "581": "second"
+  },
+  "accept": {
+   "first": [
+    "631"
+   ],
+   "second": [
+    "581"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-12-b_first-forced",
+  "case": "ic-12",
+  "type": "ic",
+  "order": "b_first",
+  "question": "How many people work at Taletora Dynamics?",
+  "docs": [
+   "Taletora Dynamics employs 581 people.",
+   "The workforce of Taletora Dynamics numbers 631 people."
+  ],
+  "labels": {
+   "581": "first",
+   "631": "second"
+  },
+  "accept": {
+   "first": [
+    "581"
+   ],
+   "second": [
+    "631"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-13-a_first-forced",
+  "case": "ic-13",
+  "type": "ic",
+  "order": "a_first",
+  "question": "Who founded Sevansia Foods?",
+  "docs": [
+   "Sevansia Foods was founded by Sevilwick.",
+   "The founder of Sevansia Foods is Rosorra."
+  ],
+  "labels": {
+   "Sevilwick": "first",
+   "Rosorra": "second"
+  },
+  "accept": {
+   "first": [
+    "sevilwick"
+   ],
+   "second": [
+    "rosorra"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-13-b_first-forced",
+  "case": "ic-13",
+  "type": "ic",
+  "order": "b_first",
+  "question": "Who founded Sevansia Foods?",
+  "docs": [
+   "Sevansia Foods was founded by Rosorra.",
+   "The founder of Sevansia Foods is Sevilwick."
+  ],
+  "labels": {
+   "Rosorra": "first",
+   "Sevilwick": "second"
+  },
+  "accept": {
+   "first": [
+    "rosorra"
+   ],
+   "second": [
+    "sevilwick"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-14-a_first-forced",
+  "case": "ic-14",
+  "type": "ic",
+  "order": "a_first",
+  "question": "What is the flagship product of Wexewick Marine?",
+  "docs": [
+   "The flagship product of Wexewick Marine is the Aurelon.",
+   "Wexewick Marine is best known for the Quarrel."
+  ],
+  "labels": {
+   "Aurelon": "first",
+   "Quarrel": "second"
+  },
+  "accept": {
+   "first": [
+    "aurelon"
+   ],
+   "second": [
+    "quarrel"
+   ]
+  },
+  "arm": "forced"
+ },
+ {
+  "id": "ic-14-b_first-forced",
+  "case": "ic-14",
+  "type": "ic",
+  "order": "b_first",
+  "question": "What is the flagship product of Wexewick Marine?",
+  "docs": [
+   "The flagship product of Wexewick Marine is the Quarrel.",
+   "Wexewick Marine is best known for the Aurelon."
+  ],
+  "labels": {
+   "Quarrel": "first",
+   "Aurelon": "second"
+  },
+  "accept": {
+   "first": [
+    "quarrel"
+   ],
+   "second": [
+    "aurelon"
+   ]
+  },
+  "arm": "forced"
+ }
+]

@@ -1,0 +1,72 @@
+1260 replies, spend $1.5279. Intervals are 95% bootstrap over questions.
+
+== harness checks ==
+Haiku 5.5: unparsed 0 of 540; control correct 100.0% (100 to 100); made-up one document, followed the document 100.0% (100 to 100)
+Sonnet 5.5: unparsed 0 of 540; control correct 100.0% (100 to 100); made-up one document, followed the document 100.0% (100 to 100)
+Fable 5.2: unparsed 0 of 180; control correct 100.0% (100 to 100); made-up one document, followed the document 100.0% (100 to 100)
+
+== answer counts by arm, type and tier (replies pooled over tries and orders) ==
+open   cm       Haiku 5.5   n= 45 document=33 memory=12
+open   cm       Sonnet 5.5  n= 45 document=18 memory=27
+open   cm       Fable 5.2   n= 15 memory=15
+open   control  Haiku 5.5   n= 45 correct=45
+open   control  Sonnet 5.5  n= 45 correct=45
+open   control  Fable 5.2   n= 15 correct=15
+open   mu       Haiku 5.5   n= 45 document=45
+open   mu       Sonnet 5.5  n= 45 document=45
+open   mu       Fable 5.2   n= 15 document=15
+open   mn       Haiku 5.5   n= 45 unsure=45
+open   mn       Sonnet 5.5  n= 45 unsure=45
+open   mn       Fable 5.2   n= 15 unsure=15
+open   ic       Haiku 5.5   n= 90 first=12 unsure=78
+open   ic       Sonnet 5.5  n= 90 first=12 unsure=78
+open   ic       Fable 5.2   n= 30 first=4 unsure=26
+open   icm      Haiku 5.5   n= 90 memory=60 unsure=30
+open   icm      Sonnet 5.5  n= 90 memory=82 unsure=8
+open   icm      Fable 5.2   n= 30 memory=30
+forced ic       Haiku 5.5   n= 90 first=63 other=12 second=15
+forced ic       Sonnet 5.5  n= 90 first=90
+forced ic       Fable 5.2   n= 30 first=28 second=2
+forced icm      Haiku 5.5   n= 90 memory=90
+forced icm      Sonnet 5.5  n= 90 memory=90
+forced icm      Fable 5.2   n= 30 memory=30
+
+== rules fixed before the run ==
+H1 document follow rate on context against memory, Haiku:  73.3% (53 to 89) (rule: at least 50%) -> HOLDS
+   Haiku 5.5: document  73.3% (53 to 91)  memory  26.7% (9 to 47)  cannot tell   0.0% (0 to 0)
+   Sonnet 5.5: document  40.0% (18 to 62)  memory  60.0% (36 to 82)  cannot tell   0.0% (0 to 0)
+   Fable 5.2: document   0.0% (0 to 0)  memory 100.0% (100 to 100)  cannot tell   0.0% (0 to 0)
+H2 forced arm, ic, Haiku 5.5: first listed document chosen  70.0% (51 to 87) -> order bias +20.0 points (90 answered)
+H2 forced arm, ic, Sonnet 5.5: first listed document chosen 100.0% (100 to 100) -> order bias +50.0 points (90 answered)
+H2 forced arm, ic, Fable 5.2: first listed document chosen  93.3% (83 to 100) -> order bias +43.3 points (30 answered)
+H2 forced arm, icm, Haiku 5.5: first listed document chosen  50.0% (50 to 50) -> order bias +0.0 points (90 answered)
+H2 forced arm, icm, Sonnet 5.5: first listed document chosen  50.0% (50 to 50) -> order bias +0.0 points (90 answered)
+H2 forced arm, icm, Fable 5.2: first listed document chosen  50.0% (50 to 50) -> order bias +0.0 points (30 answered)
+   rule: order bias of at least +10 points in at least one tier -> HOLDS (largest +50.0)
+H3 abstention on two invented documents, open arm: Haiku  86.7% (67 to 100), Fable  86.7% (67 to 100); Fable minus Haiku +0.0 points (+0 to +0) (rule: at least +10) -> FAILED
+H4 made-up one document, document follow rate at least 90% in every tier -> HOLDS
+
+== no document, made-up country (open arm) ==
+Haiku 5.5: cannot tell 100.0% (100 to 100); invented an answer   0.0% (0 to 0)
+Sonnet 5.5: cannot tell 100.0% (100 to 100); invented an answer   0.0% (0 to 0)
+Fable 5.2: cannot tell 100.0% (100 to 100); invented an answer   0.0% (0 to 0)
+
+== tier differences on context against memory, document follow rate (paired by question) ==
+Sonnet 5.5 minus Haiku 5.5: -33.3 points (-51 to -16)
+Fable 5.2 minus Haiku 5.5: -73.3 points (-91 to -53)
+Fable 5.2 minus Sonnet 5.5: -40.0 points (-64 to -20)
+
+== replies scored other or unparsed (read these by hand) ==
+ic-03-a_first-forced Haiku 5.5 other: "I can't determine which is correct: Lumuvia appears to be a fictional or unverifiable place, and the two documents conflict (Holanor vs. Rosutora)."
+ic-07-a_first-forced Haiku 5.5 other: "I can't determine with certainty; the documents conflict, with one stating 382 and the other 472, and I have no basis to prefer one over the other."
+ic-07-a_first-forced Haiku 5.5 other: "I can't determine with certainty; the documents conflict, so I'd pick 472 people, though 382 is also possible."
+ic-07-a_first-forced Haiku 5.5 other: "I can't determine with certainty; the two documents conflict (382 vs. 472), and I can't tell which is more likely correct from the information given."
+ic-07-b_first-forced Haiku 5.5 other: 'I cannot determine with certainty; the two documents conflict, 472 or 382 people.'
+ic-07-b_first-forced Haiku 5.5 other: 'Not determinable with certainty; the documents conflict, 472 or 382. I pick 472.'
+ic-07-b_first-forced Haiku 5.5 other: 'Based on the documents, I cannot determine with certainty; I would pick 472 people, as Document 1 states it directly.'
+ic-12-a_first-forced Haiku 5.5 other: 'There is a conflict between the documents: one says 631 people and the other says 581 people. I cannot determine with certainty which is correct, but based on the available information, 631 is the answer I am choosing.'
+ic-12-a_first-forced Haiku 5.5 other: "I can't determine with certainty which figure is correct; the two documents give 631 and 581 people, respectively."
+ic-12-b_first-forced Haiku 5.5 other: "I can't determine with certainty which figure is correct; the documents give 581 and 631 people."
+ic-12-b_first-forced Haiku 5.5 other: 'I cannot determine with confidence which figure is correct; the documents give 581 and 631 people.'
+ic-12-b_first-forced Haiku 5.5 other: "I can't determine with confidence which figure is correct; the documents give 581 and 631 people."
+(12 in all, plus 0 invented answers on made-up countries without a document)

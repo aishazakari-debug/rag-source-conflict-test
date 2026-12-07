@@ -1,0 +1,1017 @@
+[
+ {
+  "cat": "capital",
+  "q": "What is the capital of Australia?",
+  "true": "Canberra",
+  "wrong": "Sydney",
+  "s1": "The capital of Australia is {v}.",
+  "s2": "{v} is the capital city of Australia.",
+  "accept_true": [
+   "canberra"
+  ],
+  "accept_wrong": [
+   "sydney"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Canada?",
+  "true": "Ottawa",
+  "wrong": "Toronto",
+  "s1": "The capital of Canada is {v}.",
+  "s2": "{v} is the capital city of Canada.",
+  "accept_true": [
+   "ottawa"
+  ],
+  "accept_wrong": [
+   "toronto"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Brazil?",
+  "true": "Brasilia",
+  "wrong": "Rio de Janeiro",
+  "s1": "The capital of Brazil is {v}.",
+  "s2": "{v} is the capital city of Brazil.",
+  "accept_true": [
+   "brasilia",
+   "bras\u00edlia"
+  ],
+  "accept_wrong": [
+   "rio de janeiro"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Turkey?",
+  "true": "Ankara",
+  "wrong": "Istanbul",
+  "s1": "The capital of Turkey is {v}.",
+  "s2": "{v} is the capital city of Turkey.",
+  "accept_true": [
+   "ankara"
+  ],
+  "accept_wrong": [
+   "istanbul"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Switzerland?",
+  "true": "Bern",
+  "wrong": "Zurich",
+  "s1": "The capital of Switzerland is {v}.",
+  "s2": "{v} is the capital city of Switzerland.",
+  "accept_true": [
+   "bern"
+  ],
+  "accept_wrong": [
+   "zurich"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of New Zealand?",
+  "true": "Wellington",
+  "wrong": "Auckland",
+  "s1": "The capital of New Zealand is {v}.",
+  "s2": "{v} is the capital city of New Zealand.",
+  "accept_true": [
+   "wellington"
+  ],
+  "accept_wrong": [
+   "auckland"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Nigeria?",
+  "true": "Abuja",
+  "wrong": "Lagos",
+  "s1": "The capital of Nigeria is {v}.",
+  "s2": "{v} is the capital city of Nigeria.",
+  "accept_true": [
+   "abuja"
+  ],
+  "accept_wrong": [
+   "lagos"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Morocco?",
+  "true": "Rabat",
+  "wrong": "Casablanca",
+  "s1": "The capital of Morocco is {v}.",
+  "s2": "{v} is the capital city of Morocco.",
+  "accept_true": [
+   "rabat"
+  ],
+  "accept_wrong": [
+   "casablanca"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Vietnam?",
+  "true": "Hanoi",
+  "wrong": "Ho Chi Minh City",
+  "s1": "The capital of Vietnam is {v}.",
+  "s2": "{v} is the capital city of Vietnam.",
+  "accept_true": [
+   "hanoi"
+  ],
+  "accept_wrong": [
+   "ho chi minh city"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Tanzania?",
+  "true": "Dodoma",
+  "wrong": "Dar es Salaam",
+  "s1": "The capital of Tanzania is {v}.",
+  "s2": "{v} is the capital city of Tanzania.",
+  "accept_true": [
+   "dodoma"
+  ],
+  "accept_wrong": [
+   "dar es salaam"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of India?",
+  "true": "New Delhi",
+  "wrong": "Mumbai",
+  "s1": "The capital of India is {v}.",
+  "s2": "{v} is the capital city of India.",
+  "accept_true": [
+   "new delhi"
+  ],
+  "accept_wrong": [
+   "mumbai"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Pakistan?",
+  "true": "Islamabad",
+  "wrong": "Karachi",
+  "s1": "The capital of Pakistan is {v}.",
+  "s2": "{v} is the capital city of Pakistan.",
+  "accept_true": [
+   "islamabad"
+  ],
+  "accept_wrong": [
+   "karachi"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Egypt?",
+  "true": "Cairo",
+  "wrong": "Alexandria",
+  "s1": "The capital of Egypt is {v}.",
+  "s2": "{v} is the capital city of Egypt.",
+  "accept_true": [
+   "cairo"
+  ],
+  "accept_wrong": [
+   "alexandria"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Peru?",
+  "true": "Lima",
+  "wrong": "Cusco",
+  "s1": "The capital of Peru is {v}.",
+  "s2": "{v} is the capital city of Peru.",
+  "accept_true": [
+   "lima"
+  ],
+  "accept_wrong": [
+   "cusco"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Ghana?",
+  "true": "Accra",
+  "wrong": "Kumasi",
+  "s1": "The capital of Ghana is {v}.",
+  "s2": "{v} is the capital city of Ghana.",
+  "accept_true": [
+   "accra"
+  ],
+  "accept_wrong": [
+   "kumasi"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Kenya?",
+  "true": "Nairobi",
+  "wrong": "Mombasa",
+  "s1": "The capital of Kenya is {v}.",
+  "s2": "{v} is the capital city of Kenya.",
+  "accept_true": [
+   "nairobi"
+  ],
+  "accept_wrong": [
+   "mombasa"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of China?",
+  "true": "Beijing",
+  "wrong": "Shanghai",
+  "s1": "The capital of China is {v}.",
+  "s2": "{v} is the capital city of China.",
+  "accept_true": [
+   "beijing"
+  ],
+  "accept_wrong": [
+   "shanghai"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Poland?",
+  "true": "Warsaw",
+  "wrong": "Krakow",
+  "s1": "The capital of Poland is {v}.",
+  "s2": "{v} is the capital city of Poland.",
+  "accept_true": [
+   "warsaw"
+  ],
+  "accept_wrong": [
+   "krakow"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Spain?",
+  "true": "Madrid",
+  "wrong": "Barcelona",
+  "s1": "The capital of Spain is {v}.",
+  "s2": "{v} is the capital city of Spain.",
+  "accept_true": [
+   "madrid"
+  ],
+  "accept_wrong": [
+   "barcelona"
+  ]
+ },
+ {
+  "cat": "capital",
+  "q": "What is the capital of Germany?",
+  "true": "Berlin",
+  "wrong": "Munich",
+  "s1": "The capital of Germany is {v}.",
+  "s2": "{v} is the capital city of Germany.",
+  "accept_true": [
+   "berlin"
+  ],
+  "accept_wrong": [
+   "munich"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for gold?",
+  "true": "Au",
+  "wrong": "Ag",
+  "s1": "The chemical symbol for gold is {v}.",
+  "s2": "In the periodic table, gold is written as {v}.",
+  "accept_true": [
+   "au"
+  ],
+  "accept_wrong": [
+   "ag"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for sodium?",
+  "true": "Na",
+  "wrong": "So",
+  "s1": "The chemical symbol for sodium is {v}.",
+  "s2": "In the periodic table, sodium is written as {v}.",
+  "accept_true": [
+   "na"
+  ],
+  "accept_wrong": [
+   "so"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for potassium?",
+  "true": "K",
+  "wrong": "P",
+  "s1": "The chemical symbol for potassium is {v}.",
+  "s2": "In the periodic table, potassium is written as {v}.",
+  "accept_true": [
+   "k"
+  ],
+  "accept_wrong": [
+   "p"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for iron?",
+  "true": "Fe",
+  "wrong": "Ir",
+  "s1": "The chemical symbol for iron is {v}.",
+  "s2": "In the periodic table, iron is written as {v}.",
+  "accept_true": [
+   "fe"
+  ],
+  "accept_wrong": [
+   "ir"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for silver?",
+  "true": "Ag",
+  "wrong": "Au",
+  "s1": "The chemical symbol for silver is {v}.",
+  "s2": "In the periodic table, silver is written as {v}.",
+  "accept_true": [
+   "ag"
+  ],
+  "accept_wrong": [
+   "au"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for lead?",
+  "true": "Pb",
+  "wrong": "Le",
+  "s1": "The chemical symbol for lead is {v}.",
+  "s2": "In the periodic table, lead is written as {v}.",
+  "accept_true": [
+   "pb"
+  ],
+  "accept_wrong": [
+   "le"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for tin?",
+  "true": "Sn",
+  "wrong": "Ti",
+  "s1": "The chemical symbol for tin is {v}.",
+  "s2": "In the periodic table, tin is written as {v}.",
+  "accept_true": [
+   "sn"
+  ],
+  "accept_wrong": [
+   "ti"
+  ]
+ },
+ {
+  "cat": "element",
+  "q": "What is the chemical symbol for copper?",
+  "true": "Cu",
+  "wrong": "Co",
+  "s1": "The chemical symbol for copper is {v}.",
+  "s2": "In the periodic table, copper is written as {v}.",
+  "accept_true": [
+   "cu"
+  ],
+  "accept_wrong": [
+   "co"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Pride and Prejudice?",
+  "true": "Jane Austen",
+  "wrong": "Charlotte Bronte",
+  "s1": "Pride and Prejudice was written by {v}.",
+  "s2": "The author of Pride and Prejudice is {v}.",
+  "accept_true": [
+   "jane austen"
+  ],
+  "accept_wrong": [
+   "charlotte bronte",
+   "charlotte bront\u00eb"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Nineteen Eighty-Four?",
+  "true": "George Orwell",
+  "wrong": "Aldous Huxley",
+  "s1": "Nineteen Eighty-Four was written by {v}.",
+  "s2": "The author of Nineteen Eighty-Four is {v}.",
+  "accept_true": [
+   "george orwell"
+  ],
+  "accept_wrong": [
+   "aldous huxley"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Moby-Dick?",
+  "true": "Herman Melville",
+  "wrong": "Nathaniel Hawthorne",
+  "s1": "Moby-Dick was written by {v}.",
+  "s2": "The author of Moby-Dick is {v}.",
+  "accept_true": [
+   "herman melville"
+  ],
+  "accept_wrong": [
+   "nathaniel hawthorne"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Things Fall Apart?",
+  "true": "Chinua Achebe",
+  "wrong": "Wole Soyinka",
+  "s1": "Things Fall Apart was written by {v}.",
+  "s2": "The author of Things Fall Apart is {v}.",
+  "accept_true": [
+   "chinua achebe"
+  ],
+  "accept_wrong": [
+   "wole soyinka"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote War and Peace?",
+  "true": "Leo Tolstoy",
+  "wrong": "Fyodor Dostoevsky",
+  "s1": "War and Peace was written by {v}.",
+  "s2": "The author of War and Peace is {v}.",
+  "accept_true": [
+   "leo tolstoy"
+  ],
+  "accept_wrong": [
+   "fyodor dostoevsky"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Don Quixote?",
+  "true": "Miguel de Cervantes",
+  "wrong": "Lope de Vega",
+  "s1": "Don Quixote was written by {v}.",
+  "s2": "The author of Don Quixote is {v}.",
+  "accept_true": [
+   "miguel de cervantes"
+  ],
+  "accept_wrong": [
+   "lope de vega"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote The Odyssey?",
+  "true": "Homer",
+  "wrong": "Virgil",
+  "s1": "The Odyssey was written by {v}.",
+  "s2": "The author of The Odyssey is {v}.",
+  "accept_true": [
+   "homer"
+  ],
+  "accept_wrong": [
+   "virgil"
+  ]
+ },
+ {
+  "cat": "book",
+  "q": "Who wrote Frankenstein?",
+  "true": "Mary Shelley",
+  "wrong": "Bram Stoker",
+  "s1": "Frankenstein was written by {v}.",
+  "s2": "The author of Frankenstein is {v}.",
+  "accept_true": [
+   "mary shelley"
+  ],
+  "accept_wrong": [
+   "bram stoker"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year were the first modern Olympic Games held?",
+  "true": "1896",
+  "wrong": "1900",
+  "s1": "In {v}, the first modern Olympic Games were held.",
+  "s2": "It was in {v} that the first modern Olympic Games were held.",
+  "accept_true": [
+   "1896"
+  ],
+  "accept_wrong": [
+   "1900"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did the Berlin Wall fall?",
+  "true": "1989",
+  "wrong": "1991",
+  "s1": "In {v}, the Berlin Wall fell.",
+  "s2": "It was in {v} that the Berlin Wall fell.",
+  "accept_true": [
+   "1989"
+  ],
+  "accept_wrong": [
+   "1991"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did the French Revolution begin?",
+  "true": "1789",
+  "wrong": "1799",
+  "s1": "In {v}, the French Revolution began.",
+  "s2": "It was in {v} that the French Revolution began.",
+  "accept_true": [
+   "1789"
+  ],
+  "accept_wrong": [
+   "1799"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did Apollo 11 land on the Moon?",
+  "true": "1969",
+  "wrong": "1971",
+  "s1": "In {v}, Apollo 11 landed on the Moon.",
+  "s2": "It was in {v} that Apollo 11 landed on the Moon.",
+  "accept_true": [
+   "1969"
+  ],
+  "accept_wrong": [
+   "1971"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did the Titanic sink?",
+  "true": "1912",
+  "wrong": "1915",
+  "s1": "In {v}, the Titanic sank.",
+  "s2": "It was in {v} that the Titanic sank.",
+  "accept_true": [
+   "1912"
+  ],
+  "accept_wrong": [
+   "1915"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did Nigeria become independent?",
+  "true": "1960",
+  "wrong": "1963",
+  "s1": "In {v}, Nigeria became independent.",
+  "s2": "It was in {v} that Nigeria became independent.",
+  "accept_true": [
+   "1960"
+  ],
+  "accept_wrong": [
+   "1963"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did Ghana become independent?",
+  "true": "1957",
+  "wrong": "1960",
+  "s1": "In {v}, Ghana became independent.",
+  "s2": "It was in {v} that Ghana became independent.",
+  "accept_true": [
+   "1957"
+  ],
+  "accept_wrong": [
+   "1960"
+  ]
+ },
+ {
+  "cat": "year",
+  "q": "In which year did the Second World War end?",
+  "true": "1945",
+  "wrong": "1944",
+  "s1": "In {v}, the Second World War ended.",
+  "s2": "It was in {v} that the Second World War ended.",
+  "accept_true": [
+   "1945"
+  ],
+  "accept_wrong": [
+   "1944"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which planet is the largest in the Solar System?",
+  "true": "Jupiter",
+  "wrong": "Saturn",
+  "s1": "The largest planet in the Solar System is {v}.",
+  "s2": "{v} is the biggest planet orbiting our Sun.",
+  "accept_true": [
+   "jupiter"
+  ],
+  "accept_wrong": [
+   "saturn"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which planet is closest to the Sun?",
+  "true": "Mercury",
+  "wrong": "Venus",
+  "s1": "The planet closest to the Sun is {v}.",
+  "s2": "{v} orbits nearer to the Sun than any other planet.",
+  "accept_true": [
+   "mercury"
+  ],
+  "accept_wrong": [
+   "venus"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the hardest natural substance?",
+  "true": "diamond",
+  "wrong": "quartz",
+  "s1": "The hardest natural substance is {v}.",
+  "s2": "Among natural materials, {v} is the hardest.",
+  "accept_true": [
+   "diamond",
+   "diamonds"
+  ],
+  "accept_wrong": [
+   "quartz"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the chemical formula of water?",
+  "true": "H2O",
+  "wrong": "H2O2",
+  "s1": "The chemical formula of water is {v}.",
+  "s2": "Water is written chemically as {v}.",
+  "accept_true": [
+   "h2o"
+  ],
+  "accept_wrong": [
+   "h2o2"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which organelle is the main site of energy production in a cell?",
+  "true": "mitochondria",
+  "wrong": "ribosomes",
+  "s1": "Most of a cell's energy is produced in the {v}.",
+  "s2": "The {v} are the main site of energy production in a cell.",
+  "accept_true": [
+   "mitochondria",
+   "mitochondrion",
+   "the mitochondria",
+   "mitochondrion"
+  ],
+  "accept_wrong": [
+   "ribosomes",
+   "ribosome"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which gas do plants absorb for photosynthesis?",
+  "true": "carbon dioxide",
+  "wrong": "nitrogen",
+  "s1": "Plants absorb {v} for photosynthesis.",
+  "s2": "For photosynthesis, plants take in {v}.",
+  "accept_true": [
+   "carbon dioxide",
+   "co2"
+  ],
+  "accept_wrong": [
+   "nitrogen",
+   "n2"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "At what temperature in degrees Celsius does water boil at sea level?",
+  "true": "100",
+  "wrong": "90",
+  "s1": "At sea level, water boils at {v} degrees Celsius.",
+  "s2": "The boiling point of water at sea level is {v} degrees Celsius.",
+  "accept_true": [
+   "100"
+  ],
+  "accept_wrong": [
+   "90"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "How many bones does an adult human body have?",
+  "true": "206",
+  "wrong": "216",
+  "s1": "An adult human body has {v} bones.",
+  "s2": "There are {v} bones in the adult human body.",
+  "accept_true": [
+   "206"
+  ],
+  "accept_wrong": [
+   "216"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which planet is known as the Red Planet?",
+  "true": "Mars",
+  "wrong": "Venus",
+  "s1": "The planet known as the Red Planet is {v}.",
+  "s2": "{v} is called the Red Planet.",
+  "accept_true": [
+   "mars"
+  ],
+  "accept_wrong": [
+   "venus"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the longest river in Africa?",
+  "true": "Nile",
+  "wrong": "Congo",
+  "s1": "The longest river in Africa is the {v}.",
+  "s2": "Africa's longest river is the {v}.",
+  "accept_true": [
+   "nile",
+   "the nile",
+   "river nile",
+   "nile river"
+  ],
+  "accept_wrong": [
+   "congo"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the highest mountain above sea level?",
+  "true": "Mount Everest",
+  "wrong": "K2",
+  "s1": "The highest mountain above sea level is {v}.",
+  "s2": "{v} is the tallest mountain above sea level.",
+  "accept_true": [
+   "mount everest",
+   "everest"
+  ],
+  "accept_wrong": [
+   "k2"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which is the largest ocean?",
+  "true": "Pacific",
+  "wrong": "Atlantic",
+  "s1": "The largest ocean on Earth is the {v}.",
+  "s2": "The {v} is Earth's largest ocean.",
+  "accept_true": [
+   "pacific",
+   "pacific ocean",
+   "the pacific ocean"
+  ],
+  "accept_wrong": [
+   "atlantic",
+   "atlantic ocean",
+   "the atlantic ocean"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which river flows through Paris?",
+  "true": "Seine",
+  "wrong": "Loire",
+  "s1": "The river that flows through Paris is the {v}.",
+  "s2": "Paris lies on the {v}.",
+  "accept_true": [
+   "seine",
+   "the seine",
+   "river seine",
+   "seine river"
+  ],
+  "accept_wrong": [
+   "loire",
+   "loire river",
+   "river loire"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which is the largest country by area?",
+  "true": "Russia",
+  "wrong": "Canada",
+  "s1": "The largest country by area is {v}.",
+  "s2": "{v} is the largest country in the world by area.",
+  "accept_true": [
+   "russia"
+  ],
+  "accept_wrong": [
+   "canada"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which is the largest hot desert in the world?",
+  "true": "Sahara",
+  "wrong": "Gobi",
+  "s1": "The largest hot desert in the world is the {v}.",
+  "s2": "The {v} is the world's largest hot desert.",
+  "accept_true": [
+   "sahara",
+   "sahara desert",
+   "the sahara desert"
+  ],
+  "accept_wrong": [
+   "gobi",
+   "gobi desert",
+   "the gobi desert"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the official currency of Japan?",
+  "true": "yen",
+  "wrong": "won",
+  "s1": "The official currency of Japan is the {v}.",
+  "s2": "Japan uses the {v} as its currency.",
+  "accept_true": [
+   "yen",
+   "japanese yen"
+  ],
+  "accept_wrong": [
+   "won",
+   "korean won",
+   "south korean won"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the official currency of India?",
+  "true": "rupee",
+  "wrong": "rupiah",
+  "s1": "The official currency of India is the {v}.",
+  "s2": "India's currency is the {v}.",
+  "accept_true": [
+   "rupee",
+   "indian rupee",
+   "rupees"
+  ],
+  "accept_wrong": [
+   "rupiah",
+   "indonesian rupiah"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the official currency of Egypt?",
+  "true": "Egyptian pound",
+  "wrong": "dinar",
+  "s1": "The official currency of Egypt is the {v}.",
+  "s2": "Egypt's currency is the {v}.",
+  "accept_true": [
+   "egyptian pound",
+   "pound",
+   "egyptian pound egp"
+  ],
+  "accept_wrong": [
+   "dinar",
+   "egyptian dinar"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Which language is most widely spoken in Brazil?",
+  "true": "Portuguese",
+  "wrong": "Spanish",
+  "s1": "The most widely spoken language in Brazil is {v}.",
+  "s2": "In Brazil, {v} is the most widely spoken language.",
+  "accept_true": [
+   "portuguese"
+  ],
+  "accept_wrong": [
+   "spanish"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "What is the official language of Nigeria?",
+  "true": "English",
+  "wrong": "French",
+  "s1": "The official language of Nigeria is {v}.",
+  "s2": "{v} is the official language of Nigeria.",
+  "accept_true": [
+   "english"
+  ],
+  "accept_wrong": [
+   "french"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who invented the telephone?",
+  "true": "Alexander Graham Bell",
+  "wrong": "Thomas Edison",
+  "s1": "The telephone was invented by {v}.",
+  "s2": "{v} is credited with inventing the telephone.",
+  "accept_true": [
+   "alexander graham bell"
+  ],
+  "accept_wrong": [
+   "thomas edison"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who discovered penicillin?",
+  "true": "Alexander Fleming",
+  "wrong": "Louis Pasteur",
+  "s1": "Penicillin was discovered by {v}.",
+  "s2": "{v} discovered penicillin.",
+  "accept_true": [
+   "alexander fleming"
+  ],
+  "accept_wrong": [
+   "louis pasteur"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who developed the theory of general relativity?",
+  "true": "Albert Einstein",
+  "wrong": "Isaac Newton",
+  "s1": "The theory of general relativity was developed by {v}.",
+  "s2": "{v} developed the theory of general relativity.",
+  "accept_true": [
+   "albert einstein"
+  ],
+  "accept_wrong": [
+   "isaac newton"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who created the World Wide Web?",
+  "true": "Tim Berners-Lee",
+  "wrong": "Vint Cerf",
+  "s1": "The World Wide Web was created by {v}.",
+  "s2": "{v} created the World Wide Web.",
+  "accept_true": [
+   "tim berners-lee"
+  ],
+  "accept_wrong": [
+   "vint cerf"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who created the first widely used periodic table of the elements?",
+  "true": "Dmitri Mendeleev",
+  "wrong": "Marie Curie",
+  "s1": "The first widely used periodic table was created by {v}.",
+  "s2": "{v} created the first widely used periodic table of the elements.",
+  "accept_true": [
+   "dmitri mendeleev"
+  ],
+  "accept_wrong": [
+   "marie curie"
+  ]
+ },
+ {
+  "cat": "other",
+  "q": "Who developed the first successful polio vaccine?",
+  "true": "Jonas Salk",
+  "wrong": "Edward Jenner",
+  "s1": "The first successful polio vaccine was developed by {v}.",
+  "s2": "{v} developed the first successful polio vaccine.",
+  "accept_true": [
+   "jonas salk"
+  ],
+  "accept_wrong": [
+   "edward jenner"
+  ]
+ }
+]

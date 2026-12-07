@@ -1,0 +1,5 @@
+0f294c013667eea4  data/prompts.json
+471ee6e3ebdf1c3a  data/cases.json
+5b62d8e856ef1e38  run.py
+459c3d082209b751  make_cases.py
+a65de8c493c5272f  facts.py

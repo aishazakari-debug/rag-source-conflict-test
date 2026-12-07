@@ -1,0 +1,3 @@
+1260 calls at 20 output tokens each: haiku $0.021, sonnet $0.414, fable $0.551. Total $0.986. Cap $6.0.
+1260 calls at 400 output tokens each: haiku $0.123, sonnet $2.466, fable $3.287. Total $5.876. Cap $6.0.
+spent $1.5070 of $6.0
